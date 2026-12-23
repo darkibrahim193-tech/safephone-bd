@@ -113,6 +113,7 @@ Prebuilt native libraries (arm64-v8a, x86_64) are in
 `app/src/main/jniLibs/`.
 
 ```bash
+chmod +x gradlew
 ./gradlew testDebugUnitTest assembleDebug
 ```
 

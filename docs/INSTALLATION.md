@@ -50,6 +50,7 @@ Building from source (for personal inspection under the license)
 requires JDK 17+, Android SDK and Gradle:
 
 ```bash
+chmod +x gradlew
 ./gradlew assembleRelease
 ```
 

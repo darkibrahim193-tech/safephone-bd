@@ -63,8 +63,8 @@
     {
       "path": ".github/workflows/build.yml",
       "category": "config",
-      "sizeBytes": 1658,
-      "sha256": "37f2a141ebc1f61eab84ab173cf2eea321517db2822e48bd37de12c96e5f4ccd",
+      "sizeBytes": 1697,
+      "sha256": "f4e27a23d07e2a6f2917bf258d1525949dc5c045d906d804b2f1cf28782b7eba",
       "copyrightHeader": "not-applicable"
     },
     {
@@ -161,8 +161,8 @@
     {
       "path": "README.md",
       "category": "documentation",
-      "sizeBytes": 10514,
-      "sha256": "b673dc9b052e53de105f521f4ca4468779c04f86b7c8dc3c9b254eb28be87223",
+      "sizeBytes": 10531,
+      "sha256": "50fa419a4c8d15eb67b8956d44796ad25288bf415371bdeb47da36a970ce0a31",
       "copyrightHeader": "not-applicable"
     },
     {
@@ -1260,8 +1260,8 @@
     {
       "path": "docs/INSTALLATION.md",
       "category": "documentation",
-      "sizeBytes": 2620,
-      "sha256": "f20a5f761b909bff87745a63056e9c01a328dfe62fd2c7dff4e4288490ff14b2",
+      "sizeBytes": 2637,
+      "sha256": "bae38539a15e67ef537ef7a7d712162104caa34816513b468e198367d9ed99d5",
       "copyrightHeader": "not-applicable"
     },
     {

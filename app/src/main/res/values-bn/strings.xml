@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (c) 2026 DARK IBRAHIM. All rights reserved.
+  Project: SafePhone BD.
+  License: Proprietary - See LICENSE.
+  Unauthorized redistribution and commercial use are prohibited.
+-->
+
+<resources>
+    <string name="app_name">SafePhone BD</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_scan">স্ক্যান</string>
+    <string name="nav_apps">অ্যাপ</string>
+    <string name="nav_url">লিংক</string>
+    <string name="nav_reports">রিপোর্ট</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="dashboard_title">ফোনের নিরাপত্তা সারাংশ</string>
+    <string name="quick_scan">দ্রুত স্ক্যান</string>
+    <string name="quick_scan_sub">সেটিংস, অ্যাপ পারমিশন ও বিশেষ অ্যাক্সেস পরীক্ষা করুন</string>
+    <string name="url_shortcut">লিংক চেকার</string>
+    <string name="url_shortcut_sub">সন্দেহজনক লিংক বা মেসেজ অফলাইনে পরীক্ষা করুন</string>
+    <string name="apps_shortcut">অ্যাপ অডিট</string>
+    <string name="apps_shortcut_sub">প্রতিটি অ্যাপের পারমিশন, স্বাক্ষর ও ঝুঁকি</string>
+    <string name="open_action">খুলুন</string>
+    <string name="last_scan">শেষ স্ক্যান</string>
+    <string name="no_scan_yet">এখনো স্ক্যান হয়নি</string>
+    <string name="no_scan_yet_body">আসল নিরাপত্তা স্কোর ও ফলাফল দেখতে স্ক্যান চালান। স্ক্যান না হলে কিছু দেখানো হয় না।</string>
+    <string name="findings_summary">ফলাফলের সারাংশ</string>
+    <string name="latest_history">সাম্প্রতিক স্ক্যান ইতিহাস</string>
+    <string name="scan_title">নিরাপত্তা স্ক্যান</string>
+    <string name="scan_categories">স্ক্যানের ধাপ</string>
+    <string name="stage_packages">ইনস্টল করা অ্যাপ পড়া</string>
+    <string name="stage_apps">অ্যাপ অডিট</string>
+    <string name="stage_settings">ফোনের সেটিংস পরীক্ষা</string>
+    <string name="stage_scoring">স্কোর হিসাব</string>
+    <string name="status_pending">অপেক্ষায়</string>
+    <string name="status_running">চলছে</string>
+    <string name="status_done">শেষ</string>
+    <string name="status_error">ব্যর্থ</string>
+    <string name="scan_result">স্ক্যানের ফলাফল</string>
+    <string name="view_apps">অ্যাপ অডিট দেখুন</string>
+    <string name="view_report">রিপোর্ট দেখুন</string>
+    <string name="url_title">লিংক চেকার</string>
+    <string name="url_safety_note">পরীক্ষা করা লিংক কখনো নিজে থেকে খোলা হয় না।</string>
+    <string name="copy_link">লেখা কপি করুন</string>
+    <string name="reports_title">রিপোর্ট</string>
+    <string name="detailed_report">বিস্তারিত রিপোর্ট (সর্বশেষ স্ক্যান)</string>
+    <string name="export_pdf">PDF তৈরি করুন</string>
+    <string name="share_pdf">PDF শেয়ার করুন</string>
+    <string name="pdf_ready">PDF রিপোর্ট তৈরি</string>
+    <string name="pdf_failed">PDF তৈরি করা যায়নি</string>
+    <string name="filter_severity">গুরুত্ব</string>
+    <string name="filter_all_findings">সব ফলাফল</string>
+    <string name="file_integrity">ফাইল যাচাই (SHA-256)</string>
+    <string name="settings_title">সেটিংস</string>
+    <string name="language_title">ভাষা</string>
+    <string name="theme_title">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="theme_light">লাইট</string>
+    <string name="solutions_title">ফোনের সমাধান</string>
+    <string name="binary_inspection">ফাইলের গঠন পরীক্ষা (C++)</string>
+    <string name="binary_engine_status">C++ binary engine</string>
+    <string name="detected_type">আসল ধরন</string>
+    <string name="network_title">Network পরীক্ষা (Go)</string>
+    <string name="network_live">Live পরীক্ষা</string>
+    <string name="network_cert">Certificate</string>
+    <string name="network_headers">Headers</string>
+    <string name="network_dns">DNS record</string>
+    <string name="network_live_warning">Live পরীক্ষায় এই domain-টি DNS-এর কাছে যাবে এবং ওই server-এ সংযোগ হবে। শুধু বোতাম চাপলেই চলবে। আর কিছু পাঠানো হয় না।</string>
+    <string name="network_offline_note">Paste করে পরীক্ষা পুরোপুরি এই ফোনেই হয়; কোথাও কিছু পাঠানো হয় না।</string>
+    <string name="network_input_live">Domain বা https URL, যেমন example.com</string>
+    <string name="network_input_cert">PEM certificate paste করুন</string>
+    <string name="network_input_headers">HTTP response header paste করুন</string>
+    <string name="network_input_dns">SPF / DMARC / DKIM record paste করুন</string>
+    <string name="network_run">পরীক্ষা করুন</string>
+    <string name="network_running">পরীক্ষা চলছে…</string>
+    <string name="network_unavailable">Go engine এই ফোনে চালু হয়নি; এই অংশটি পাওয়া যাচ্ছে না, বাকি সব চলবে।</string>
+    <string name="network_error">এই input পরীক্ষা করা যায়নি। Format ঠিক আছে কিনা দেখে আবার চেষ্টা করুন।</string>
+</resources>

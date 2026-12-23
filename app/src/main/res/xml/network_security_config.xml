@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (c) 2026 DARK IBRAHIM. All rights reserved.
+  Project: SafePhone BD.
+  License: Proprietary - See LICENSE.
+  Unauthorized redistribution and commercial use are prohibited.
+-->
+
+<!-- Phase 59: explicit cleartext denial for every domain (the
+     manifest already sets usesCleartextTraffic=false; this makes
+     the policy auditable in one place). No certificate pinning:
+     the only network feature is the user-tapped live check of a
+     domain the user supplies, so pins cannot be known in advance.
+     User-installed CAs are not trusted for app traffic. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

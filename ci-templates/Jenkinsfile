@@ -1,0 +1,18 @@
+// SafePhone BD CI template — Jenkins declarative pipeline (Phase 33)
+// Requires a Node.js >= 22.13 agent. Gate = CLI exit code.
+pipeline {
+  agent any
+  stages {
+    stage('Build engines') {
+      steps { sh 'node web/build.mjs' }
+    }
+    stage('SafePhone BD scan') {
+      steps {
+        sh 'node tools/safephone-cli/safephone.mjs scan project . --format sarif --out safephone.sarif.json --fail-on HIGH'
+      }
+    }
+  }
+  post {
+    always { archiveArtifacts artifacts: 'safephone.sarif.json', allowEmptyArchive: true }
+  }
+}

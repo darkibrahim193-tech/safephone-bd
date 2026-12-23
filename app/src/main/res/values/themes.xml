@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (c) 2026 DARK IBRAHIM. All rights reserved.
+  Project: SafePhone BD.
+  License: Proprietary - See LICENSE.
+  Unauthorized redistribution and commercial use are prohibited.
+-->
+
+<resources>
+    <style name="Theme.SafePhone" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FAFAFA</item>
+        <item name="android:navigationBarColor">#FAFAFA</item>
+        <item name="android:windowBackground">#FAFAFA</item>
+    </style>
+</resources>

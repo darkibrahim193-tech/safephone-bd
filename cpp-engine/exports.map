@@ -1,0 +1,7 @@
+{
+  global:
+    Java_com_darkibrahim_safephone_BinaryEngine_nativeVersion;
+    Java_com_darkibrahim_safephone_BinaryEngine_nativeInspect;
+  local:
+    *;
+};

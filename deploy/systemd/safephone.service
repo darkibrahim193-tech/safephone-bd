@@ -1,0 +1,35 @@
+# SafePhone BD server without Docker (systemd).
+# Install: copy the project to /opt/safephone-bd, create the
+# safephone user, put secrets in /etc/safephone-bd/env (mode 600),
+# then: systemctl daemon-reload && systemctl enable --now safephone
+[Unit]
+Description=SafePhone BD self-hosted server
+After=network.target
+
+[Service]
+Type=simple
+User=safephone
+Group=safephone
+WorkingDirectory=/opt/safephone-bd
+EnvironmentFile=/etc/safephone-bd/env
+Environment=SAFEPHONE_HOST=127.0.0.1
+Environment=SAFEPHONE_PORT=8787
+Environment=SAFEPHONE_DB_PATH=/var/lib/safephone-bd/safephone.db
+Environment=SAFEPHONE_BACKUP_DIR=/var/lib/safephone-bd/backups
+ExecStart=/usr/bin/node server/bin/safephone-server.mjs serve
+Restart=on-failure
+RestartSec=5
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/safephone-bd
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=512M
+CPUQuota=100%
+
+[Install]
+WantedBy=multi-user.target

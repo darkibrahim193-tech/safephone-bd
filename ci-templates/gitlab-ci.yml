@@ -1,0 +1,12 @@
+# SafePhone BD CI template — GitLab CI (Phase 33)
+# Include or copy into .gitlab-ci.yml. Gate = CLI exit code.
+safephone-scan:
+  image: node:22
+  stage: test
+  script:
+    - node web/build.mjs
+    - node tools/safephone-cli/safephone.mjs scan project . --format sarif --out safephone.sarif.json --fail-on HIGH
+  artifacts:
+    when: always
+    paths:
+      - safephone.sarif.json

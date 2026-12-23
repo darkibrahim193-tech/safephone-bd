@@ -1,0 +1,23 @@
+# Terraform/OpenTofu EXAMPLE ONLY — evaluated, not applied, and not
+# required. SafePhone BD runs on one small Linux server; most users
+# should follow docs/LINUX_SERVER_SETUP.md instead. This sketch
+# shows the intended shape (one VM, firewall 22/80/443 only, the
+# API port 8787 never public) without provider credentials.
+#
+# terraform {
+#   required_providers { /* your provider here */ }
+# }
+# variable "ssh_public_key" { type = string }
+# variable "domain"         { type = string }
+#
+# resource "<provider>_server" "safephone" {
+#   name = "safephone-bd"
+#   # 2 vCPU / 2 GB RAM / 20 GB disk is ample for Profile B.
+#   # user_data: install Docker + Caddy, clone the release,
+#   # write .env from your secret manager, docker compose up -d.
+# }
+# Firewall rules to create alongside:
+#   inbound 22/tcp  from your admin IP only
+#   inbound 80,443/tcp from anywhere (reverse proxy + TLS)
+#   inbound 8787    NEVER public (localhost reverse proxy only)
+#   outbound 443    for OS/package updates

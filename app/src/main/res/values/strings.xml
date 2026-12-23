@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (c) 2026 DARK IBRAHIM. All rights reserved.
+  Project: SafePhone BD.
+  License: Proprietary - See LICENSE.
+  Unauthorized redistribution and commercial use are prohibited.
+-->
+
+<resources>
+    <string name="app_name">SafePhone BD</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_url">URL</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="dashboard_title">Device security overview</string>
+    <string name="quick_scan">Quick scan</string>
+    <string name="quick_scan_sub">Check settings, app permissions and special access</string>
+    <string name="url_shortcut">URL checker</string>
+    <string name="url_shortcut_sub">Check a suspicious link or message offline</string>
+    <string name="apps_shortcut">App audit</string>
+    <string name="apps_shortcut_sub">Permissions, signing and risk per app</string>
+    <string name="open_action">Open</string>
+    <string name="last_scan">Last scan</string>
+    <string name="no_scan_yet">No scan yet</string>
+    <string name="no_scan_yet_body">Run a scan to see your real security score and findings. Nothing is shown until a scan runs.</string>
+    <string name="findings_summary">Findings summary</string>
+    <string name="latest_history">Latest scan history</string>
+    <string name="scan_title">Security scan</string>
+    <string name="scan_categories">Scan stages</string>
+    <string name="stage_packages">Reading installed apps</string>
+    <string name="stage_apps">Auditing apps</string>
+    <string name="stage_settings">Checking device settings</string>
+    <string name="stage_scoring">Calculating score</string>
+    <string name="status_pending">Waiting</string>
+    <string name="status_running">Running</string>
+    <string name="status_done">Done</string>
+    <string name="status_error">Failed</string>
+    <string name="scan_result">Scan result</string>
+    <string name="view_apps">View app audit</string>
+    <string name="view_report">View report</string>
+    <string name="url_title">URL checker</string>
+    <string name="url_safety_note">Checked links are never opened automatically.</string>
+    <string name="copy_link">Copy text</string>
+    <string name="reports_title">Reports</string>
+    <string name="detailed_report">Detailed report (latest scan)</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="pdf_ready">PDF report is ready</string>
+    <string name="pdf_failed">PDF could not be created</string>
+    <string name="filter_severity">Severity</string>
+    <string name="filter_all_findings">All findings</string>
+    <string name="file_integrity">File integrity (SHA-256)</string>
+    <string name="settings_title">Settings</string>
+    <string name="language_title">Language</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="solutions_title">Device solutions</string>
+    <string name="binary_inspection">Binary structure check (C++)</string>
+    <string name="binary_engine_status">C++ binary engine</string>
+    <string name="detected_type">Detected type</string>
+    <string name="network_title">Network analysis (Go)</string>
+    <string name="network_live">Live check</string>
+    <string name="network_cert">Certificate</string>
+    <string name="network_headers">Headers</string>
+    <string name="network_dns">DNS records</string>
+    <string name="network_live_warning">Live check sends this domain to DNS and connects to that server. It runs only when you tap the button. Nothing else is sent.</string>
+    <string name="network_offline_note">Paste analysis runs fully on this phone; nothing is sent anywhere.</string>
+    <string name="network_input_live">Domain or https URL, e.g. example.com</string>
+    <string name="network_input_cert">Paste a PEM certificate</string>
+    <string name="network_input_headers">Paste HTTP response headers</string>
+    <string name="network_input_dns">Paste SPF / DMARC / DKIM record text</string>
+    <string name="network_run">Run check</string>
+    <string name="network_running">Checking…</string>
+    <string name="network_unavailable">Go engine did not start on this phone; this section is unavailable, everything else works.</string>
+    <string name="network_error">Could not analyse this input. Check the format and try again.</string>
+</resources>

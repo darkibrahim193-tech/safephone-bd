@@ -1,0 +1,152 @@
+{
+ "analyzers": [
+  {
+   "languageId": "python",
+   "extensions": [
+    ".py"
+   ],
+   "status": "implemented",
+   "method": "Python lexer + recursive-descent AST + taint + Django/Flask/FastAPI/SQLAlchemy analysis (Phase 45, web/src/python.ts); 66 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "javascript",
+   "extensions": [
+    ".js"
+   ],
+   "status": "implemented",
+   "method": "ESTree-like AST + taint + React/Next/Express/Vue/Angular analysis (Phase 44, web/src/jsts.ts); 66 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "typescript",
+   "extensions": [
+    ".ts"
+   ],
+   "status": "implemented",
+   "method": "ESTree-like AST + taint + React/Next/Express/Vue/Angular analysis (Phase 44, web/src/jsts.ts); 66 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "java",
+   "extensions": [
+    ".java"
+   ],
+   "status": "implemented",
+   "method": "Java lexer + recursive-descent AST + taint + Spring/dependency analysis (Phase 42, web/src/java.ts); 51 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "kotlin",
+   "extensions": [
+    ".kt"
+   ],
+   "status": "implemented",
+   "method": "Kotlin lexer + recursive-descent AST + Android manifest/Gradle correlation (Phase 43, web/src/kotlin.ts); 60 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "c",
+   "extensions": [
+    ".c"
+   ],
+   "status": "implemented",
+   "method": "C/C++ lexer + bounded preprocessor + recursive-descent/Pratt AST + memory/buffer data-flow (Phase 48, web/src/cxx.ts); 71 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "cpp",
+   "extensions": [
+    ".cpp"
+   ],
+   "status": "implemented",
+   "method": "C/C++ lexer + bounded preprocessor + recursive-descent/Pratt AST + memory/buffer data-flow (Phase 48, web/src/cxx.ts); 71 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "rust",
+   "extensions": [
+    ".rs"
+   ],
+   "status": "implemented",
+   "method": "Rust lexer + recursive-descent AST + unsafe/FFI/concurrency audit + Cargo analysis (Phase 49, web/src/rust.ts); 77 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "go",
+   "extensions": [
+    ".go"
+   ],
+   "status": "implemented",
+   "method": "Go lexer + recursive-descent AST + flow-sensitive data-flow + go.mod analysis (Phase 47, web/src/go.ts); 66 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "php",
+   "extensions": [
+    ".php"
+   ],
+   "status": "implemented",
+   "method": "PHP lexer + recursive-descent AST + Laravel/Symfony/WordPress/Composer analysis (Phase 46, web/src/php.ts); 80 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "ruby",
+   "extensions": [
+    ".rb",
+    ".erb",
+    ".rake",
+    ".gemspec"
+   ],
+   "status": "implemented",
+   "method": "Ruby lexer + recursive-descent AST + Rails/Sinatra/ERB/Gemfile analysis (Phase 53, web/src/ruby.ts); 126 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "csharp",
+   "extensions": [
+    ".cs"
+   ],
+   "status": "implemented",
+   "method": "C# lexer + recursive-descent AST + ASP.NET Core/EF Core/NuGet analysis (Phase 50, web/src/csharp.ts); 105 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "swift",
+   "extensions": [
+    ".swift"
+   ],
+   "status": "implemented",
+   "method": "Swift lexer + recursive-descent AST + iOS/macOS config/SPM analysis (Phase 51, web/src/swift.ts); 99 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "dart",
+   "extensions": [
+    ".dart"
+   ],
+   "status": "implemented",
+   "method": "Dart lexer + recursive-descent AST + Flutter platform config/pub analysis (Phase 52, web/src/dart.ts); 113 rules",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "sql",
+   "extensions": [
+    ".sql"
+   ],
+   "status": "implemented",
+   "method": "SQL dialect-aware AST (PostgreSQL/MySQL/MariaDB-subset/SQLite/T-SQL/Oracle) + privilege/config/migration/backup analysis (Phase 54, web/src/sql.ts); 126 rules; SQL never executed",
+   "version": "2.0.0"
+  },
+  {
+   "languageId": "bash",
+   "extensions": [
+    ".sh"
+   ],
+   "status": "implemented",
+   "method": "Bash/POSIX lexer + recursive-descent AST + per-expansion quoting context + flow-sensitive taint + download/install/source inventory (Phase 55, web/src/bash.ts); 89 rules; scripts never executed",
+   "version": "2.0.0"
+  }
+ ],
+ "comment": "Phase 10: all 16 analyzers implemented in web/src/source.ts (plugin registry ANALYZER_REGISTRY), tests in web/test-analyzers.mjs. Pattern/taint-lite suspicion signs, code never executed."
+}

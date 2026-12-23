@@ -1,0 +1,26 @@
+# SafePhone BD CI template — GitHub Actions (Phase 33)
+# Copy to .github/workflows/safephone.yml in your project.
+# Quality gate uses real scan results; the job fails when findings
+# at or above FAIL_ON exist (CLI exit code 1).
+name: SafePhone BD Security Scan
+on: [push, pull_request]
+jobs:
+  safephone:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build SafePhone BD engines
+        run: node web/build.mjs
+      - name: Scan project (quality gate)
+        run: >
+          node tools/safephone-cli/safephone.mjs scan project .
+          --format sarif --out safephone.sarif.json --fail-on HIGH
+      - name: Upload SARIF
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: safephone-sarif
+          path: safephone.sarif.json

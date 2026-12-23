@@ -1,0 +1,67 @@
+# SafePhone BD single-server deployment (Profile B, Phase 36).
+# The API port is bound to localhost only; put a TLS reverse proxy
+# (see deploy/Caddyfile.example) in front for public access.
+# Secrets come from a local .env file (never commit it).
+# This compose file was statically validated in tests; it was not
+# run in the development VM (no Docker/Podman there).
+services:
+  safephone:
+    build: .
+    image: safephone-bd:2.0.0
+    restart: unless-stopped
+    user: "10001:10001"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      SAFEPHONE_HOST: "0.0.0.0"
+      SAFEPHONE_PORT: "8787"
+      SAFEPHONE_DB_PATH: /data/safephone.db
+      SAFEPHONE_BACKUP_DIR: /data/backups
+      SAFEPHONE_BOOTSTRAP_TOKEN: "${SAFEPHONE_BOOTSTRAP_TOKEN:?set in .env}"
+      SAFEPHONE_BACKUP_KEY: "${SAFEPHONE_BACKUP_KEY:-}"
+      SAFEPHONE_BACKUP_INTERVAL_MS: "${SAFEPHONE_BACKUP_INTERVAL_MS:-86400000}"
+      SAFEPHONE_BACKUP_DELETE_TOKEN: "${SAFEPHONE_BACKUP_DELETE_TOKEN:-}"
+      SAFEPHONE_UPDATE_PUBLIC_KEY_PEM: "${SAFEPHONE_UPDATE_PUBLIC_KEY_PEM:-}"
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - safephone-data:/data
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "node", "-e",
+        "fetch('http://127.0.0.1:8787/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Optional separate worker process (same image, job loop only).
+  # Enable with: docker compose --profile worker up -d
+  worker:
+    build: .
+    image: safephone-bd:2.0.0
+    restart: unless-stopped
+    user: "10001:10001"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      SAFEPHONE_DB_PATH: /data/safephone.db
+      SAFEPHONE_BACKUP_DIR: /data/backups
+    volumes:
+      - safephone-data:/data
+    entrypoint: ["node", "server/bin/safephone-server.mjs", "worker"]
+    profiles: ["worker"]
+
+volumes:
+  safephone-data:

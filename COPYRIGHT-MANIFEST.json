@@ -1,0 +1,3529 @@
+{
+  "manifestVersion": 1,
+  "project": "SafePhone BD",
+  "copyrightOwner": "DARK IBRAHIM",
+  "copyrightNotice": "Copyright (c) 2026 DARK IBRAHIM. All rights reserved.",
+  "version": "2.0.0",
+  "license": "CUSTOM-PROPRIETARY",
+  "licenseFile": "LICENSE",
+  "noticeVersion": 1,
+  "developerCredit": "Developed by DARK IBRAHIM",
+  "officialWebsite": "https://darkibrahim193-tech.github.io/",
+  "officialGithubProfile": "https://github.com/darkibrahim193-tech",
+  "officialTelegram": "https://t.me/Hunter_1B4H14",
+  "release": {
+    "channel": "local-unreleased",
+    "note": "No official public release exists yet. A copy is an official verified release only when its Android signing certificate or signed release manifest verifies against the owner's published key and checksums."
+  },
+  "thirdPartyNoticesFile": "THIRD-PARTY-NOTICES.md",
+  "thirdPartyComponents": [
+    {
+      "name": "AndroidX Compose / Material3 / Activity / Lifecycle / Core KTX",
+      "license": "Apache-2.0",
+      "scope": "android-runtime"
+    },
+    {
+      "name": "Kotlin standard library + Kotlinx Coroutines",
+      "license": "Apache-2.0",
+      "scope": "android-runtime"
+    },
+    {
+      "name": "Android Gradle Plugin + Kotlin plugins",
+      "license": "Apache-2.0",
+      "scope": "build-time"
+    },
+    {
+      "name": "Gradle wrapper",
+      "license": "Apache-2.0",
+      "scope": "build-time"
+    },
+    {
+      "name": "JUnit 4.13.2",
+      "license": "EPL-1.0",
+      "scope": "test-only"
+    },
+    {
+      "name": "Rust standard library",
+      "license": "MIT OR Apache-2.0",
+      "scope": "native-runtime"
+    },
+    {
+      "name": "Go standard library",
+      "license": "BSD-3-Clause",
+      "scope": "native-runtime"
+    },
+    {
+      "name": "Node.js built-ins / Python standard library",
+      "license": "MIT / PSF-2.0",
+      "scope": "runtime-environment"
+    }
+  ],
+  "fileCount": 493,
+  "files": [
+    {
+      "path": ".github/workflows/build.yml",
+      "category": "config",
+      "sizeBytes": 1658,
+      "sha256": "37f2a141ebc1f61eab84ab173cf2eea321517db2822e48bd37de12c96e5f4ccd",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".github/workflows/native.yml",
+      "category": "config",
+      "sizeBytes": 919,
+      "sha256": "a9ff29210ff14244877116b470158f37a47783ff0fead439cebad6bc27e0b124",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "category": "config",
+      "sizeBytes": 1234,
+      "sha256": "445cf87e860a60ed9161bb4c8e3254ebc585ba5fcfe2f6971a4a90b6eaf05fec",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".github/workflows/release-candidate.yml",
+      "category": "config",
+      "sizeBytes": 1825,
+      "sha256": "0fc1eac0571fc1fddf12654ba75c275cc39dd8128d070cc822ff19e96980a1b3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".github/workflows/rust.yml",
+      "category": "config",
+      "sizeBytes": 914,
+      "sha256": "251215d6532b267db2288e237d71890293fe444a371202ea270e7d9d96e63858",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".github/workflows/web.yml",
+      "category": "config",
+      "sizeBytes": 4498,
+      "sha256": "fb0868baff99c7baf81a868d47507a003fae72c212b339b2f932718dc1290822",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": ".gitignore",
+      "category": "source",
+      "sizeBytes": 251,
+      "sha256": "2d04ddf564d1e6c17dd8cfade16689d14de1f417913b212d0299c9cb75d509af",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 18318,
+      "sha256": "0ff9299e3847682e1381e746c3c4eaca9bcef6d0b5ebb65be01d5c49b8446a17",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": "documentation",
+      "sizeBytes": 67797,
+      "sha256": "c9167fe7b55002707c08387195a532c3ab8657c450528b1401c4ba9dd13ec3c3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "category": "documentation",
+      "sizeBytes": 1619,
+      "sha256": "09ef2eab5cd7ae7e0a209fd7c7f311acdaa7c3aa52d71d60e41366c4da5835a2",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "category": "documentation",
+      "sizeBytes": 2642,
+      "sha256": "927cc64ccefbb20b55cc4c6ec42b0d96ef335e9b4aa6b240c807e6aa14a83e1c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "Dockerfile",
+      "category": "source",
+      "sizeBytes": 1330,
+      "sha256": "df5152009bf377143c781787e404bff5e45ed5b761a26ab411bd1f3efc29e25c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation",
+      "sizeBytes": 6224,
+      "sha256": "d6860eaaaa2c1c180197552579dc44bb09fdc5e3d576789df44d99498cb5ae2d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "PRIVACY.md",
+      "category": "documentation",
+      "sizeBytes": 6907,
+      "sha256": "79b5c182fffd2e20ea98c10634aaead2b2db12d741046f0447a8a9b0fa312fb0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation",
+      "sizeBytes": 10514,
+      "sha256": "b673dc9b052e53de105f521f4ca4468779c04f86b7c8dc3c9b254eb28be87223",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "RELEASE-CHECKLIST.md",
+      "category": "documentation",
+      "sizeBytes": 4015,
+      "sha256": "4698e79db5be3c03feaff4d783cd2382605e00fd75b03074b72e881a7152cc38",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "SECURITY-DETECTION.md",
+      "category": "documentation",
+      "sizeBytes": 10959,
+      "sha256": "88154d8db074f3c5dcbbf19ad3c402a9de0e712777d850d81b46622a0a601181",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 2113,
+      "sha256": "e6632da010a0b44465a7b95b05658c0758940a8cfca2284524b2fe4c92a85bc5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "category": "documentation",
+      "sizeBytes": 5337,
+      "sha256": "13c547624ba3b856fd2014bdb9703ba373694ce5eccf10917c736dfa41888197",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "analyzers/README.md",
+      "category": "documentation",
+      "sizeBytes": 1082,
+      "sha256": "c8e011af77c05af9061fd959ec669f43e3d4e0d5c76bdc950713df9e6d855b1c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "analyzers/interface.ts",
+      "category": "source",
+      "sizeBytes": 2702,
+      "sha256": "c73209bae9b555a176a10189cff19cf1c4261096c2e6c813bdffc88450c7995e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "analyzers/registry.json",
+      "category": "config",
+      "sizeBytes": 4430,
+      "sha256": "170611e4799d688411aa5c3399e17318ac3fceda0be3ce9a194c5db84dbcdd84",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/README.md",
+      "category": "documentation",
+      "sizeBytes": 613,
+      "sha256": "a63887fe6ddf8a4ddb0304da8ec7cc898cf0f6736f69a204174b90ea67ac73da",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "category": "source",
+      "sizeBytes": 5571,
+      "sha256": "36e03541031d75416c8e32fdd42ef46744a2798666ec838e9fb5a581ff03c434",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "category": "config",
+      "sizeBytes": 545,
+      "sha256": "d9af418d88d6bab6110d25108a812611065777b615c8c4292470d30423486806",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "category": "config",
+      "sizeBytes": 2789,
+      "sha256": "d8b8b95b7acc1dc1597c1a62fabaf0447350fc83b1a0a39366dc63df4fbd41e5",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/AppIcon.kt",
+      "category": "source",
+      "sizeBytes": 3205,
+      "sha256": "b697ca5992decc3efe6890e604a00485122dd7cdfb18d5461fa35ad6c8a47606",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/BinaryEngine.kt",
+      "category": "source",
+      "sizeBytes": 17841,
+      "sha256": "56748d2e5731e07d51ea7a19f7435a7b696f82e6832e2c6795db22003feb59af",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/Design.kt",
+      "category": "source",
+      "sizeBytes": 13460,
+      "sha256": "b6ce64bea084e47e48d3b60f7cd030bebdcae7cb3eeff38cbadd91a52e73d116",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/DesignTokens.kt",
+      "category": "source",
+      "sizeBytes": 2360,
+      "sha256": "a143c6b7f0f86ae81cee9d16ef5f1896a8db8b622c3c3b111698d9b8f2889db7",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/DeviceScan.kt",
+      "category": "source",
+      "sizeBytes": 13176,
+      "sha256": "b1472b6cc644c9121e8b4f042e0f71e5bf77d985ce88515e58ca4e3bcfe2dab0",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/FileIntegrity.kt",
+      "category": "source",
+      "sizeBytes": 9493,
+      "sha256": "f2d6dd2599e786eb5e096cf7e03b1067cdf31feaa5fad4aaf01f6d69a5ae8cb2",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/Findings.kt",
+      "category": "source",
+      "sizeBytes": 10830,
+      "sha256": "a843f4e85df65f354e3f65b6057531c21c60024de5cf9a78ae1dd8c59ddfa1ec",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/GoEngine.kt",
+      "category": "source",
+      "sizeBytes": 23606,
+      "sha256": "fdf2dfb1865033f0483b4b0e292d34f3b9cb5455f0b3f7b0a57c2e984314dd16",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/History.kt",
+      "category": "source",
+      "sizeBytes": 2848,
+      "sha256": "fdb099d5b4deb3ada62a6715d52bce2287959a10d29577357dd6c98b04c760f4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/MainActivity.kt",
+      "category": "source",
+      "sizeBytes": 94206,
+      "sha256": "25bf3c8d3108832c0136855bd3a9467d34a8e9eaa5198acce43bedf2db979742",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/NativeEngine.kt",
+      "category": "source",
+      "sizeBytes": 17656,
+      "sha256": "94ca5f163a097edc4edfa9edfdb6c0582733ca223edb340621c879025c57934f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/Navigation.kt",
+      "category": "source",
+      "sizeBytes": 2820,
+      "sha256": "ebd341321e37a1dba65792c3df81c8d588384440526d0869fa3dfc17fd172343",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/ReportPdf.kt",
+      "category": "source",
+      "sizeBytes": 6655,
+      "sha256": "380550a05efe7ecebf13c658e774af010c95a588a3f1acae1916d53f4681a633",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/RiskEngine.kt",
+      "category": "source",
+      "sizeBytes": 16620,
+      "sha256": "377ac8d700f7c6e91ea3f26d2cf185c3d5c793603e3bef3bbdc128386be7ee09",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/ScamChecker.kt",
+      "category": "source",
+      "sizeBytes": 35101,
+      "sha256": "c7e06fff215f8610a53b115b3d43e1fb8ef4f2a9b771dc74fd3352bdb254d82b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/SecureStorage.kt",
+      "category": "source",
+      "sizeBytes": 7602,
+      "sha256": "14e28a2ef3d43aa0360099b917c1f89a909bfaf97cb39295016955300c686b17",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/SecurityAssistant.kt",
+      "category": "source",
+      "sizeBytes": 13175,
+      "sha256": "772fce9c2492b0b6a7f486a402a8efa94aa2f45700878efaa06bd558832fb17d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/Strings.kt",
+      "category": "source",
+      "sizeBytes": 43272,
+      "sha256": "a6e1977655aee5a85e0d5b97e49d83cfd9223f27cc285d9c34a2723828628184",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/java/com/darkibrahim/safephone/ThreatIntel.kt",
+      "category": "source",
+      "sizeBytes": 16474,
+      "sha256": "0eab78d1a9a40654bc39054403ad36b2593868e620eb72f7b28180722c76f621",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libsafephone_binary.so",
+      "category": "asset",
+      "sizeBytes": 253256,
+      "sha256": "95f9685613c922b7e1b02a9a059fb628b66d8314fa91fa2c04eae5cf1d35babb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libsafephone_engine.so",
+      "category": "asset",
+      "sizeBytes": 466144,
+      "sha256": "7328f78107a2b74ad00294dfeee9011dcb0657be514f39559e11950a76d857e5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/jniLibs/arm64-v8a/libsafephone_go.so",
+      "category": "asset",
+      "sizeBytes": 5809840,
+      "sha256": "03cde0347f0b54738e6e56d507a947b3b6b38606befdd83a175f3378b0f61522",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/jniLibs/x86_64/libsafephone_binary.so",
+      "category": "asset",
+      "sizeBytes": 240976,
+      "sha256": "2dade113be35fc9c619162a757b57a4c261e7313c0ccc9f1acfe6410796d9a1e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/jniLibs/x86_64/libsafephone_engine.so",
+      "category": "asset",
+      "sizeBytes": 509448,
+      "sha256": "51d547a1ee2b260f9f1a943e6b864fbf850935cc7477f483327f16cdf13acf04",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/jniLibs/x86_64/libsafephone_go.so",
+      "category": "asset",
+      "sizeBytes": 6134640,
+      "sha256": "e739cb15b7e95bcf62641804db257de961dd155f377d528ab5a39a4125ee5dbe",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/dark_ibrahim_logo.jpg",
+      "category": "asset",
+      "sizeBytes": 79848,
+      "sha256": "748413a66c1f9bfe698f9d6deafabe72aa221904341b08d1cde45edd956f2397",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_apps.xml",
+      "category": "config",
+      "sizeBytes": 554,
+      "sha256": "669722fb70942da7887d20bdec216ae6d289b4e6fa27f3b08bda8aff2a3769d6",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_file.xml",
+      "category": "config",
+      "sizeBytes": 498,
+      "sha256": "bc3be094d60e6acd30b1726fc4ef9c3d505a15145ad6208aca1c2c2dfb66d586",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_home.xml",
+      "category": "config",
+      "sizeBytes": 517,
+      "sha256": "368c2921172b19278eb1ef98f7eedb3144c3a6967fc72ed49b4f86e54ac452f5",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_info.xml",
+      "category": "config",
+      "sizeBytes": 596,
+      "sha256": "865e4724e931712dec3fe5b8eca3c0738cc9173c7668a40aa0d7e7c986faeffd",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher.xml",
+      "category": "config",
+      "sizeBytes": 955,
+      "sha256": "96d21e346f43806e22332cb543531acab85efaecb16b64917d320749867005c6",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "category": "config",
+      "sizeBytes": 885,
+      "sha256": "19696024665937f57b082479b9684c7ee54998fe783fbd0e544c0f9022cdcd2d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+      "category": "config",
+      "sizeBytes": 885,
+      "sha256": "5fd0e8877045d640f8b566194e1659cba61372a77738188c79e5029a5874681d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_link.xml",
+      "category": "config",
+      "sizeBytes": 766,
+      "sha256": "2c42b11fb8775febbd299c7d077d04a614040e5fc654ad83403822613d8284b2",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_report.xml",
+      "category": "config",
+      "sizeBytes": 554,
+      "sha256": "18338be7d5b4409b81c0d03030f14e16a888c11b39c9a0a9d57a66cc8f47a09e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_scan.xml",
+      "category": "config",
+      "sizeBytes": 622,
+      "sha256": "171fc255ff41e395f5487a8d05aa6f9f1ca6a3957d1aeb44012590e7b6065f3d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_search.xml",
+      "category": "config",
+      "sizeBytes": 750,
+      "sha256": "df34c7ed799b8e55d1daa6904bcb41d0abb89e521810ee742c4822062bc69004",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_settings.xml",
+      "category": "config",
+      "sizeBytes": 817,
+      "sha256": "ee366ea7685f1c9f53a8573096fad6d61be141d58fb9c93a69a9bc6050cb62d7",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_shield.xml",
+      "category": "config",
+      "sizeBytes": 573,
+      "sha256": "6b040a7259190e23a797157db065b761509fc226f42ca79ef3a347ee91965522",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "category": "config",
+      "sizeBytes": 532,
+      "sha256": "ca28585318f7a41a8f8948e7c77780e8da4f50397cb7ed7a0e025694712f73d4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "category": "config",
+      "sizeBytes": 532,
+      "sha256": "ca28585318f7a41a8f8948e7c77780e8da4f50397cb7ed7a0e025694712f73d4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "category": "asset",
+      "sizeBytes": 2017,
+      "sha256": "6a053e146bc5a661c23a1de446ac3b80e5a17759ae028a47aa88b10dbe549336",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "category": "asset",
+      "sizeBytes": 3624,
+      "sha256": "9ea1e5ac3b2b22866d6de831eb06f6b4526fc967f28b57076cc091591fa97122",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "category": "asset",
+      "sizeBytes": 1446,
+      "sha256": "b795c695a0b321634849831e06067085fcaf03a469de0376ae32e1f044504083",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "category": "asset",
+      "sizeBytes": 2496,
+      "sha256": "2ce729edf914a6cfe374b91b954f9ddc8aeb52bc6e66e6e0b40bdc9ab9812b54",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "category": "asset",
+      "sizeBytes": 2427,
+      "sha256": "81d37ab3f13837229573cce3a463dd0c30d75c4c81d347e0735d6102774cce57",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "category": "asset",
+      "sizeBytes": 4897,
+      "sha256": "222a343bd00d4131457979dde6c92410e8598a0969295a9e8e048c5bda1e72b4",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "category": "asset",
+      "sizeBytes": 2917,
+      "sha256": "72165c3c078cd43fe05073182d7ecfccc3efcb814f0b0b01d38bacc43fdf6432",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "category": "asset",
+      "sizeBytes": 7414,
+      "sha256": "dd11d40530e3d33b4684c94c4cc3498b7678a0bf11f1a7a5138fb2f17d254a68",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "category": "asset",
+      "sizeBytes": 4466,
+      "sha256": "dea3c95dc504bf03229934574e88a17c71b075ac98bee9e88753c84062ace603",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "category": "asset",
+      "sizeBytes": 9676,
+      "sha256": "8d6628a303cd02c8816ced41e2982f07358a14af0660bf9308d2eac93aa2ae51",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "app/src/main/res/values-bn/strings.xml",
+      "category": "config",
+      "sizeBytes": 6607,
+      "sha256": "c4473af0b6ec45876f7e347024ef3a3a707fbfad5db838b25c5db784306be77d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/values-night/themes.xml",
+      "category": "config",
+      "sizeBytes": 596,
+      "sha256": "ebb6c1b25c496d0eb98888398d6d6dc7ed90baf465db92bfbdd425eae6ff8a7a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "category": "config",
+      "sizeBytes": 315,
+      "sha256": "bffaf9152e0b0b70c00d4fa035f9242447dac71a840e27db9e55f980552e92b1",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "category": "config",
+      "sizeBytes": 4668,
+      "sha256": "bf59eed827f3b04b4d5c7bb97e5d69f345187338a2f0aeef183d37709ec2275c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "category": "config",
+      "sizeBytes": 601,
+      "sha256": "746b673e61e29b969b40f491b8f1e353e26d864cca96805ef918a66ae59cdf63",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "category": "config",
+      "sizeBytes": 482,
+      "sha256": "0d19b30055d25b12e866e260d6916e0efac3f47fa69d23e5d7dafa2dd344a273",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "category": "config",
+      "sizeBytes": 814,
+      "sha256": "f52a1a95f44ed292225824604032afad8408037c825b80b87ad1d5437e75c665",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/xml/file_paths.xml",
+      "category": "config",
+      "sizeBytes": 300,
+      "sha256": "c1ce5ce9592559fc4b2bcc0aed9dd9e68cd6c000eadc6a4e70033f941e6259e8",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/main/res/xml/network_security_config.xml",
+      "category": "config",
+      "sizeBytes": 835,
+      "sha256": "7684e80f4c1ee056370905484988d4b4135e835da108357d92a37703c4251cbc",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/NativeAssistantTest.kt",
+      "category": "source",
+      "sizeBytes": 7476,
+      "sha256": "0c74dc6573d18ce13f8d281c56e4796ea7f6cb08699d80b3bef426e7328e9959",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/Phase4Test.kt",
+      "category": "source",
+      "sizeBytes": 12719,
+      "sha256": "08b856db74fd6d3af13dac5b392bab3df37e2ba9b6828436154dbfc047389592",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/Phase55Test.kt",
+      "category": "source",
+      "sizeBytes": 5392,
+      "sha256": "7098293910f02929c5bebf5248520e831a8130b6ee7db79af55bd4f856897a58",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/Phase5Test.kt",
+      "category": "source",
+      "sizeBytes": 6448,
+      "sha256": "38245fbd7a498f371be578113931cb64168880ed4fd80e8323696f8b9ce9482c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/Phase65Test.kt",
+      "category": "source",
+      "sizeBytes": 3026,
+      "sha256": "fe33709aacf665c2866899a18002956a1398e57ddeee2fd30b1e2d4ff4e2b57e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/Phase6Test.kt",
+      "category": "source",
+      "sizeBytes": 9062,
+      "sha256": "ffe509d96c62860a4172fa3dcacbb5f29657f8bb1fcdeaa18b4f8de01c1d8ab9",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/RiskEngineTest.kt",
+      "category": "source",
+      "sizeBytes": 6922,
+      "sha256": "fb1bddaab6cd609a88f947f7f14018c987b15ba4fe9f431aba20bb060f10ab60",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "app/src/test/java/com/darkibrahim/safephone/ScamCheckerTest.kt",
+      "category": "source",
+      "sizeBytes": 7628,
+      "sha256": "accbe9f1195e64346ee66849beab111cb5a60f7ec5af4b66d39422bd6d0af84d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "assets/branding/generate_icons.py",
+      "category": "source",
+      "sizeBytes": 9621,
+      "sha256": "6e65a1bdf38c73737805bf714d869a80b470cdaab7b16caf5f15054076fc959b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "assets/branding/play-store-icon-512.png",
+      "category": "asset",
+      "sizeBytes": 9797,
+      "sha256": "dff6cf28d068b2984c9b6701f358a862fc58f4ff01d337a0807228f08bb9557b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "assets/branding/safephone-icon-master-1024.png",
+      "category": "asset",
+      "sizeBytes": 17552,
+      "sha256": "c5bd5ab05065a419d79bebf8633ea7d23541e6d41638dd03322db1d6dd6e611e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "assets/branding/safephone-icon-master.svg",
+      "category": "asset",
+      "sizeBytes": 471,
+      "sha256": "c5b7bbff3a267f4e02fd8dd12ecad95427182b8864369adf279f39654ce16473",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "benchmarks/Phase6Bench.java",
+      "category": "source",
+      "sizeBytes": 4628,
+      "sha256": "29460f03684a00dc6d2db5ab7e4bc96e0aedb6bbe4c4ed60157b2d9512201abd",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "build.gradle.kts",
+      "category": "source",
+      "sizeBytes": 414,
+      "sha256": "ebd536b0e785c8f85c36f698d0c9aa08d25927885d5048f44ef9e6f803b31b9c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "ci-templates/Jenkinsfile",
+      "category": "source",
+      "sizeBytes": 536,
+      "sha256": "61939566f470a59176a2fe3ae57d67e3b6a5f0610535131126086984cdcb1c8f",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "ci-templates/github-actions.yml",
+      "category": "config",
+      "sizeBytes": 891,
+      "sha256": "818dfeffb4c91439dfa93065120da6ea5c3dc8fe8af7f27348492c63a51a005b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "ci-templates/gitlab-ci.yml",
+      "category": "config",
+      "sizeBytes": 382,
+      "sha256": "6bf95994654a771a6158ab25baa1d716539da2c1b2a2985de05029f6239b2ce1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "cpp-engine/CMakeLists.txt",
+      "category": "config",
+      "sizeBytes": 1767,
+      "sha256": "36d99d2d54a07475a6950ff4032a0572e1a426d917d65e61ca1c08884d370a34",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "cpp-engine/README.md",
+      "category": "documentation",
+      "sizeBytes": 490,
+      "sha256": "f2bf9f279442770f4240f9505bd4ccf29856bab0f6a21cdb4997d5c6883b7753",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "cpp-engine/build-native.sh",
+      "category": "source",
+      "sizeBytes": 1569,
+      "sha256": "89bf4652e86e767f7fb83abb5b2442e2cb37bffdf16786131fa94a953d3a543d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "cpp-engine/exports.map",
+      "category": "config",
+      "sizeBytes": 157,
+      "sha256": "0f5c7e1bf902d9ee59b83e4d551f714f77afb9c6814b022af394cb59105dbe31",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "cpp-engine/include/binary_inspect.h",
+      "category": "source",
+      "sizeBytes": 3345,
+      "sha256": "47eb8be3c2363174d7d62f08b5b2d135fdc9f08478e63828b9a3536d27a17458",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "cpp-engine/src/binary_inspect.cpp",
+      "category": "source",
+      "sizeBytes": 25533,
+      "sha256": "9072413b7a31bc78bfdc35e1a1495e272c9edf25789d1d938d61b297aa35310d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "cpp-engine/src/jni_bridge.cpp",
+      "category": "source",
+      "sizeBytes": 3180,
+      "sha256": "d21259d711d789b83a8f217d553137aa1fa6f315f1c3671130011da03dda0027",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "cpp-engine/tests/test_binary_inspect.cpp",
+      "category": "test",
+      "sizeBytes": 15787,
+      "sha256": "5d5dc407f13cae2d8bdd5f2dfa6d15f84787af021ff5d91a5d14973973a8579e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "deploy/Caddyfile.example",
+      "category": "config",
+      "sizeBytes": 480,
+      "sha256": "13062eb64b2147c97e8fa45e36b4d3d094fd4c6525d377fad179045f945da5c3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "deploy/systemd/safephone.service",
+      "category": "config",
+      "sizeBytes": 1027,
+      "sha256": "8b305323ead24e8257f9c34a10b67eadad85d9c00b2d72a2d578ef1333654df2",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "deploy/terraform/main.tf.example",
+      "category": "config",
+      "sizeBytes": 1002,
+      "sha256": "a0608965f65f1787cd11087dbd722baa5ece326735bff60fc4e77012b131733f",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "deploy/validate-deployment.mjs",
+      "category": "source",
+      "sizeBytes": 2180,
+      "sha256": "a2ffcb055e1006c368a01582be795cae1baf4d7d1e6cc52ec1d9f61771038fff",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "design/tokens.json",
+      "category": "config",
+      "sizeBytes": 3619,
+      "sha256": "fd173201bd602809058ecfecc6a53c2f94ff32026d6d8a4fc56bd8ba58d4a9a7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docker-compose.yml",
+      "category": "config",
+      "sizeBytes": 2111,
+      "sha256": "b241abfc89ceaa3af0d7b160038100fe2ab559d9ceed706d58282729bffcca3d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ANALYZER-ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 940,
+      "sha256": "0af4ac43f97862629ea4dc59e4bf89a0f8892c2db2ccee746c483a4a34f67750",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ANDROID-APK-VERIFICATION.md",
+      "category": "documentation",
+      "sizeBytes": 3098,
+      "sha256": "40f38f3ca7e75ed1684524e58be7cc71a63b03d956605b574bcfd169f394bb15",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ANDROID_DEVICE_ENROLLMENT.md",
+      "category": "documentation",
+      "sizeBytes": 1171,
+      "sha256": "86ced8fc2bc54d668f71d3605bfac6ce0c6566ee5002f03de891e01f7a59559a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ANDROID_RELEASE_GUIDE.md",
+      "category": "documentation",
+      "sizeBytes": 1174,
+      "sha256": "edd66f43659aca9b16ecc49268b17c8b000b38615f86d951fc2407e85668f7b1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/API-SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 4424,
+      "sha256": "c133598799e130d3b7fa8af4a4940bdee040ed16b19e0311b84419d4476d8b15",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/API_AUTHORIZATION.md",
+      "category": "documentation",
+      "sizeBytes": 869,
+      "sha256": "fd98485e426080dd6333bed3b9808f78358bc5ca2b32e6d299f208f1af842047",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/API_SECURITY_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 823,
+      "sha256": "12bfab7d6dc4398a243c9512765ab4939d62699fd4ef60678b18e625b5d80bfb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/APK_SECURITY_ANALYSIS.md",
+      "category": "documentation",
+      "sizeBytes": 719,
+      "sha256": "9cfc0cb3c57fd505a291cd459f9fbddd15ad1fe3008104869be870165abc6755",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 2238,
+      "sha256": "c6056c66b6aaa3f6166733006390c834e3c0298e3ec820b604fff65c1dfb7894",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ATTACK_PATH_ANALYSIS.md",
+      "category": "documentation",
+      "sizeBytes": 834,
+      "sha256": "e1aa9b712f84802ba3ee44137651505ed1d47d06a2cb7ea82ef96873b8d4c80e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/AUTOMATION_API.md",
+      "category": "documentation",
+      "sizeBytes": 867,
+      "sha256": "6f0128827331e40f493e053dc7f187e3e0b44ce3d621076d85fd8e1d4a6a71dc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/AUTOMATION_AUDIT.md",
+      "category": "documentation",
+      "sizeBytes": 935,
+      "sha256": "39cd1ef6837eeb874b3a4812c0b2e4f82fa4521e8abe5139b5444d00abee2b49",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/BACKUP_AND_RESTORE.md",
+      "category": "documentation",
+      "sizeBytes": 1092,
+      "sha256": "9872690b70ff66a67340c7cb708feaf992f6b98147850858605fef9bb66da9cb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/BACKUP_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1474,
+      "sha256": "b3468b2bc339dab2b8c2eadbd7326f4ef7fd6d9a242447a37d33937bf0d83834",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/BASH-SHELL-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 4407,
+      "sha256": "775c40a6b9c0f657f6849ad57ebc9395b2b7f7839f5c6bce7eab667fbe960101",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/BINARY_FORMAT_ANALYSIS.md",
+      "category": "documentation",
+      "sizeBytes": 876,
+      "sha256": "363557753388ded4864440cf87b9ae1d26dd0a1aed6f2b177a593a1627fd0de0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/BUSINESS_CONTINUITY.md",
+      "category": "documentation",
+      "sizeBytes": 1238,
+      "sha256": "0390240bf4e02a427fcd7bea0f86e904b0eb291bb9ac67f6a325a69a4465018b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CICD-INTEGRATION.md",
+      "category": "documentation",
+      "sizeBytes": 648,
+      "sha256": "40381d2d9369ebbaeeb588ddbf624333fc7a5626f187883c1efb546a75d2c432",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLI-REFERENCE.md",
+      "category": "documentation",
+      "sizeBytes": 2257,
+      "sha256": "4930be02baa2c66dee93650b7d90ef5719ea6c4c5de66c94629df28e1ea2c610",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLI_SDK_DISTRIBUTION.md",
+      "category": "documentation",
+      "sizeBytes": 518,
+      "sha256": "a6dba4b1a5de6904c34afc1a599f1cb95e94310e86953585bce6c590d4954024",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLOUD_IAM_AUDIT.md",
+      "category": "documentation",
+      "sizeBytes": 575,
+      "sha256": "f6aa6a640edef9ba89ae4981e0c60901cbfb618de636434ab61274b01018d5ff",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLOUD_PRIVACY.md",
+      "category": "documentation",
+      "sizeBytes": 585,
+      "sha256": "13b1628638c282dea0572188e5d5dcc81bc56a7406dbbd36db70ca8387951ca5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLOUD_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 2924,
+      "sha256": "6c673fab4b4ec897a863eb5c8b3f2c654ebc66b7a9683432c9ed7cd91d2ef799",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CLOUD_SECURITY_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 903,
+      "sha256": "4af0d47d172472f478ddb4d74356d811f982a87466841c6e92deb188fd74afc8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CONTAINER_SBOM.md",
+      "category": "documentation",
+      "sizeBytes": 623,
+      "sha256": "9c86cf25336ece9f609deb4cdee66b17758ba835f60e71d4d851a3aadb7ff359",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CONTAINER_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 900,
+      "sha256": "d00622324b0a4c28cc9a642fa3c146db2786a02581cf8f46ad77ff4faba7703d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CRYPTOGRAPHY-PQC.md",
+      "category": "documentation",
+      "sizeBytes": 5015,
+      "sha256": "9830860dd51718b80003b33cb446d2d58434f9021d2a7b892cb4f276cf2a7e2a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CSHARP-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 9518,
+      "sha256": "384ee4859c76f7f97569b0ad7599ad31b4d4f954539c18d720bbf26c5b49722b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CUSTOM-RULE-DEVELOPMENT.md",
+      "category": "documentation",
+      "sizeBytes": 1262,
+      "sha256": "1306dc2b4580a4ee474b4e91c8b4d17656e7279daef44eaf07c52b5e06d6dc95",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/CXX-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 5394,
+      "sha256": "a2544cf3ec166d715078ae4b4f76e32595eba605d92c2efe3c4ac55472f586a9",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DART-FLUTTER-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 8469,
+      "sha256": "4ea3315d7302c4c465e60ea32d6b8ee6895e69ed1a645aaf1361d6e726ba6119",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DATABASE_MIGRATION_POLICY.md",
+      "category": "documentation",
+      "sizeBytes": 512,
+      "sha256": "34ed6e10a2906ab8124955ef9087159aad51b3a2af546c141a54bf673dfd8f37",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DATABASE_SCHEMA.md",
+      "category": "documentation",
+      "sizeBytes": 718,
+      "sha256": "778f7cc04a2353ca5036c020eb4765ea975bbebae2d58fb25c5eb559c67a1634",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DATABASE_SETUP.md",
+      "category": "documentation",
+      "sizeBytes": 899,
+      "sha256": "471a109ef27b3e70e09f55ca29cf07c32fcccb52f67523d48c58e81eb436fb42",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DEPLOYMENT_REQUIREMENTS.md",
+      "category": "documentation",
+      "sizeBytes": 864,
+      "sha256": "d1a0855e8f8566d3be64196ae5a67e158a04936c8063f64ab63fb15852361c93",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DESIGN-SYSTEM.md",
+      "category": "documentation",
+      "sizeBytes": 6751,
+      "sha256": "a84ffc5bca982b51219f560624ab6ec49c3cac12f1d3693ae9642bbfd2d8c939",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DEVELOPER-API.md",
+      "category": "documentation",
+      "sizeBytes": 732,
+      "sha256": "f9277ceb84288d9ab0b258bfa779b67544eba626d583b0332c692e9e24a4fcbf",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DEVELOPER-TROUBLESHOOTING.md",
+      "category": "documentation",
+      "sizeBytes": 1832,
+      "sha256": "d55d31d2dacfbdb7eed1e85c5064d8724c49a7c0a602ef5f3feb2859e048ea1a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DISASTER_RECOVERY.md",
+      "category": "documentation",
+      "sizeBytes": 1670,
+      "sha256": "b8eba6cde25da1fa9dd244c2ad6eedb50f76ee3b375eec0a70732af92cc01f08",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DNS_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 734,
+      "sha256": "c9f0636e62b27daa00b0b377aa994d4b1e06895420c352e83510191c6aeacaaf",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/DOCKER_DEPLOYMENT.md",
+      "category": "documentation",
+      "sizeBytes": 1384,
+      "sha256": "5d6ca849e74339bae7c71c6d71a033a0d85c490810fbe60b4b1bdf24c3b3d7ac",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ENTERPRISE_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1362,
+      "sha256": "a03b560e536192a2a0a4c82887c0557e55e613d457c0e5ec773aa2e591521fe2",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ENVIRONMENT_CONFIGURATION.md",
+      "category": "documentation",
+      "sizeBytes": 2048,
+      "sha256": "d150adf1ffcac1ac277c2b9f52f367fb80a14911a066fcf268d54fed3d9d1053",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/EXECUTION_RECOVERY.md",
+      "category": "documentation",
+      "sizeBytes": 1100,
+      "sha256": "0fe4253820fb619a41c85fee11b32f621b66cf212e9ddd33dbd1d9975644121f",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/FEATURES.md",
+      "category": "documentation",
+      "sizeBytes": 3928,
+      "sha256": "3c42ce001124b2b4bafdd390d9fbc69105dfb345c3eaa89d9d77a4a8e58bffdc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/FLEET_MANAGEMENT.md",
+      "category": "documentation",
+      "sizeBytes": 1833,
+      "sha256": "4906371f0df12e455c3b94bdcd21e4e48466192213ff6bcfe7f9295a8c24bbde",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/FORENSICS.md",
+      "category": "documentation",
+      "sizeBytes": 4137,
+      "sha256": "cb21791821080fa6c170a3a5ff73e3f907fa36c3b7ee52be74a1897b2342cf89",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/GO-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 6800,
+      "sha256": "94f6e6bf38d7a6d2adce960c2f1e82af6f89f81ab29578226bd2f58b3b56d5e3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/HIGH_AVAILABILITY.md",
+      "category": "documentation",
+      "sizeBytes": 1285,
+      "sha256": "26ca3118cb088c8df09e2401fe5d4a615ecb39b22cb0f3e0ab531ebeb33dd3ba",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/IAC_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 1172,
+      "sha256": "779a54c173d7d05b6d17f18c78cd3f7b9ccb737d9ecf6291607921b0c06d6344",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/IDE-LSP-GUIDE.md",
+      "category": "documentation",
+      "sizeBytes": 1365,
+      "sha256": "5ad8fedd504d1436418cb01d6f7a3457a7a314d2e23f00794dd6bafce32ed0f7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/IDENTITY-ZERO-TRUST.md",
+      "category": "documentation",
+      "sizeBytes": 4950,
+      "sha256": "e1557f6fc70a0592e87ff517c95120dc62d1204701cef288477c558c0a615942",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/INCIDENT_CONTINUITY.md",
+      "category": "documentation",
+      "sizeBytes": 1241,
+      "sha256": "4c6f6924ab8a2967e69a5491bd4da97e3123ff623c49ae307692d3e9548ca1c6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/INFRASTRUCTURE_SECURITY_CHECKLIST.md",
+      "category": "documentation",
+      "sizeBytes": 1256,
+      "sha256": "3a88d0742a97bdb13cb9b9d9721f8b7f7586701310e06617d513a5bf0dd49b17",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/INSTALLATION.md",
+      "category": "documentation",
+      "sizeBytes": 2620,
+      "sha256": "f20a5f761b909bff87745a63056e9c01a328dfe62fd2c7dff4e4288490ff14b2",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/INTELLIGENCE_DATA_GOVERNANCE.md",
+      "category": "documentation",
+      "sizeBytes": 1291,
+      "sha256": "28130714089772be5c053c6fb1d5353ac40f6c3b17845373ac770dfb895c754d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/JAVA-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 5076,
+      "sha256": "1183b9a3fef7fd8636c0e45dfd0437142d87734346dc8b347b07155aaef6b7d1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/JSTS-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 5330,
+      "sha256": "e276f1ff553f939d5ec2f1ac3ea9a062b3d4af36762e8469d133663528d13fa0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/KNOWN-LIMITATIONS.md",
+      "category": "documentation",
+      "sizeBytes": 1744,
+      "sha256": "43b80313f3199871f28e61469b0e3a9a387292c63c3628676af45f9c01446a9e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/KOTLIN-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 6080,
+      "sha256": "5aa873a09a181edd4977b2c8090be6757ef9fa34557d0e8c89c3bb6aebc0f5dd",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/KUBERNETES_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 861,
+      "sha256": "e5eb42535e3db8ae67a77fe7ca81fdd13df7c2936b3b16b2f669f2bd89b871a9",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/LAB_ISOLATION_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1268,
+      "sha256": "36ea9abce44a4598baea0d6d0fe80aa6a6f1bfd9e12b8b05238ad551b54155a6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/LANGUAGE-SUPPORT-MATRIX.md",
+      "category": "documentation",
+      "sizeBytes": 7618,
+      "sha256": "6e308c09f0c216e4fd8323362f9a2136f47714f6c24fb732feb31c6596a017c1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/LINUX_SERVER_SETUP.md",
+      "category": "documentation",
+      "sizeBytes": 971,
+      "sha256": "153dea9eb5784f8706950670b1d1068b6b3327142746096fb4396ca88173b785",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/MALWARE_ANALYSIS.md",
+      "category": "documentation",
+      "sizeBytes": 2514,
+      "sha256": "957737ad534123c5232f6dca02d87bb9abfaaf2c62a297476af9cc205cfd277b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/MALWARE_ANALYSIS_SAFETY.md",
+      "category": "documentation",
+      "sizeBytes": 873,
+      "sha256": "9f5583d38d11b58e5af4da1e9be2046197e71e5b4dae4ea8cba250b8dbf28d44",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/MIGRATION_GUIDE.md",
+      "category": "documentation",
+      "sizeBytes": 509,
+      "sha256": "8b47705613dea2b776150a9f3fdc601a52c73352cc3e7e66971ab6662590cba0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/MULTI_TENANT_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 911,
+      "sha256": "d02926ed1a62e7aaedd9a202499fd087fb08927e24d43ee80181b642c54cfb20",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/NETWORK_DEFENSE.md",
+      "category": "documentation",
+      "sizeBytes": 1101,
+      "sha256": "337f1c31662b3b52296d5c658b708bdcfff760926df6e20648b0705aee505121",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/NETWORK_PRIVACY.md",
+      "category": "documentation",
+      "sizeBytes": 925,
+      "sha256": "7b29c74994701e136d99fba67cd9103e04f44dc6bc9e951888f8eb3a29fb8f34",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/NETWORK_PROTOCOL_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 778,
+      "sha256": "26c31598f79df1653872426410f8f5367a3982f1e7ccbc4251ad43b21ad1bbca",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/NETWORK_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 926,
+      "sha256": "e892706e340b6036fadea0c449486965759288fb8c3842f3d48192ecb5f9673c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/OFFLINE-MODE.md",
+      "category": "documentation",
+      "sizeBytes": 2167,
+      "sha256": "ba99ef3b89df096793fc87752b657ef4f2d85c196722fbfa6e5da13f08706274",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/OFFLINE.md",
+      "category": "documentation",
+      "sizeBytes": 8716,
+      "sha256": "7eb1e5a8084010b92e393187b1d32989794713e7508f1b8339be9aad8d5402d3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ORGANIZATION_ADMINISTRATION.md",
+      "category": "documentation",
+      "sizeBytes": 913,
+      "sha256": "8ba63936c4a31420a6a0bacf6c9186bcbe778a5f31e624af7abeee17e1931dad",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/OWNERSHIP-AND-SIGNING.md",
+      "category": "documentation",
+      "sizeBytes": 8157,
+      "sha256": "ad878c5bbf5c8a54ac4d64a5ea20ea139aeb43e9b524444ea9f5b7cc537cc79a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PHP-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 5634,
+      "sha256": "13d4914f52a7e24f2fb0459e340ad75862bdf0715842f2891f81a49395fc93d1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PLAYBOOK_DEVELOPMENT.md",
+      "category": "documentation",
+      "sizeBytes": 1181,
+      "sha256": "07d62a77a765758d95096d764aa4cff2777abb743f2c1f1882b78f29ee968944",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/POLICY_ENGINE.md",
+      "category": "documentation",
+      "sizeBytes": 1137,
+      "sha256": "b142bdcf664188db3b212e7929f4d50d644c323c7f63313c903ae408eb2efb73",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PREDICTIVE_ANALYTICS.md",
+      "category": "documentation",
+      "sizeBytes": 1303,
+      "sha256": "a772c8524733f1d8b81484adb07638b5fc528d1671fba0ba0a2b4e3778245bc3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PRIVACY.md",
+      "category": "documentation",
+      "sizeBytes": 5652,
+      "sha256": "7e444c6d816b5481856fee00f5e87b77c102e4eb9afbd0a4786d27f63fb73224",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PROGRAMMING-LANGUAGES.md",
+      "category": "documentation",
+      "sizeBytes": 2530,
+      "sha256": "aef35bf11ba6cbbf9f96c9afcc2d79e10c37b4f64334daf3d5459e2947614501",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/PYTHON-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 3668,
+      "sha256": "d97071362f743d7f4bd874bd78247586fe439b8313d101ae39d49415b6b2dc8e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RBAC_ABAC.md",
+      "category": "documentation",
+      "sizeBytes": 948,
+      "sha256": "41770d86463c717d90df87f155b031458115abe99972ed505ddacef3f6aa0c20",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/README.md",
+      "category": "documentation",
+      "sizeBytes": 1143,
+      "sha256": "b01cddd127e158509c2110f07124f9134f75d328b075212eae727feed8797df6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RECOVERY_OBJECTIVES.md",
+      "category": "documentation",
+      "sizeBytes": 772,
+      "sha256": "451f990d9aa8ecc8a142e947ea60e6413571ac6c22f25a514257ce1fa6b91194",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RELEASE-NOTES-v2.0.0.md",
+      "category": "documentation",
+      "sizeBytes": 4526,
+      "sha256": "e9c7216f08c54f9aa5541b52a3b6e395dcef7f513752960281461c393d49bb0a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "category": "documentation",
+      "sizeBytes": 2391,
+      "sha256": "c5d90361885915a5ada876876cdd3cf1eb7e473d2bc16f2d36f2fc1be09a1e0a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RELEASE_ENGINEERING.md",
+      "category": "documentation",
+      "sizeBytes": 1528,
+      "sha256": "c831ed2555f576e2150727bdda759029aefc6548151558aed3809019f016e795",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RELEASE_RECOVERY.md",
+      "category": "documentation",
+      "sizeBytes": 641,
+      "sha256": "c5311972db97f6ac0bd1f3418e67433ba129dbff1c954ca0795764192f10a1f5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RESEARCH-RULES.md",
+      "category": "documentation",
+      "sizeBytes": 5091,
+      "sha256": "a63d7a84821c34fd2355644a5bda7fb42713fc311877e7b73caf916f85fefd40",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RESEARCH_DATASET_MANAGEMENT.md",
+      "category": "documentation",
+      "sizeBytes": 869,
+      "sha256": "531b75940bee79b16290ac336fd8be3165c597d424c3312424a3c17780e7aadc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RISK-COMPLIANCE.md",
+      "category": "documentation",
+      "sizeBytes": 4237,
+      "sha256": "62caa78a299c95947df16194821ade1408c31f8825425d134a9bd8b37b9fdd11",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RISK_CORRELATION_ENGINE.md",
+      "category": "documentation",
+      "sizeBytes": 1450,
+      "sha256": "62a4caeb19c6f598148f14834f27d2412ee0cabf3fe595309a0ad003b6b81efe",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RISK_REGISTER.md",
+      "category": "documentation",
+      "sizeBytes": 578,
+      "sha256": "6f55644d799d910deceeff7212556693c614462bf7968f43431fa527ba5e0669",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RISK_SCORING_METHODOLOGY.md",
+      "category": "documentation",
+      "sizeBytes": 1698,
+      "sha256": "a0a18509a74de0ab836ede211384e5f09619aacd07ef82c9e46cc2d21c3794fb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "category": "documentation",
+      "sizeBytes": 1992,
+      "sha256": "f43db6aa042cfe45e626254ac651732c56f6fdcb95e7e8ee363e3b9b824145ac",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RUBY-RAILS-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 6930,
+      "sha256": "a441fa3b02d47d0412c1c31568ca9e08ba53145eb59fe84a6330b80e73e9d1d9",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/RUST-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 8819,
+      "sha256": "94e0609f5265049774394cdfd005333c2acc27a4f90c6c076d6be54e8344f7c7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SBOM.md",
+      "category": "documentation",
+      "sizeBytes": 5304,
+      "sha256": "49075d0df01143f829e3cf08ed55e70908765b50120d7069eae2712d84b9441d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SDK-API-REFERENCE.md",
+      "category": "documentation",
+      "sizeBytes": 1260,
+      "sha256": "846e1f83981fec9e3437b41af02b5d9a602cf92b5db911b3a43b879f7879b146",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SDK-GUIDE.md",
+      "category": "documentation",
+      "sizeBytes": 1381,
+      "sha256": "6816da792673d1f622050b885c02125e9a13da60add30fabd70a3cb6c0983736",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURE_UPDATE_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1122,
+      "sha256": "284d166bd254f49fa9433f0388372926a1e8409cbc7f630f9f60d5b7bacf4756",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY-RULES.md",
+      "category": "documentation",
+      "sizeBytes": 2287,
+      "sha256": "908610473c143ad6a70985e31c8da06dc995b45d97ae084a2fa950c5b9490445",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_EVENT_BUS.md",
+      "category": "documentation",
+      "sizeBytes": 878,
+      "sha256": "6bc527ded951225c7a9389a0adc53bfec13bb2031d4f1725d3c3218b8160b14d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_INTELLIGENCE.md",
+      "category": "documentation",
+      "sizeBytes": 2623,
+      "sha256": "5907320770ae60074920d7ff995598dbbc3417e1ee04d2e3c125be66565901fe",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_MODEL.md",
+      "category": "documentation",
+      "sizeBytes": 612,
+      "sha256": "7d10806b330c9108817433ed30dc0bbdd43261ff4c45cf4365c644a4414de2c4",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_ORCHESTRATION.md",
+      "category": "documentation",
+      "sizeBytes": 1430,
+      "sha256": "3fe12f7e760f915ae913e6c9fb2ac38ac6afd1d14d1c43d73f11497946a2b9b5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_PRIORITIZATION.md",
+      "category": "documentation",
+      "sizeBytes": 844,
+      "sha256": "b1fc13ed23ee48412c4a96c65d3f853f2371ec0af22c6594962274f2980c2a52",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_REGRESSION_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 1048,
+      "sha256": "8eee1bc9ad52ad18f2789b4909e7dee3853e51a99a3fd02ed5d5921180f7b58d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SECURITY_RESEARCH_LAB.md",
+      "category": "documentation",
+      "sizeBytes": 1799,
+      "sha256": "3252e6410bb5033148174a91a3db29ae36eb15bb8951305e48d6bcab02275729",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SELF_HOSTED_INSTALLATION.md",
+      "category": "documentation",
+      "sizeBytes": 2089,
+      "sha256": "f01f666171a09d3bbe76b4cf6f85d288c97174e1dc516eea9dce6fe6c341aad5",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SOC-INCIDENT-RESPONSE.md",
+      "category": "documentation",
+      "sizeBytes": 3900,
+      "sha256": "b0368b6bdddd6f49e0c1b9437806ae03f18d58cd0c00918c8e82d68561e8df07",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SOFTWARE_SUPPLY_CHAIN.md",
+      "category": "documentation",
+      "sizeBytes": 771,
+      "sha256": "b77bb59ec27db8d36329d472629ae3593dd5aeeefed3729708d29e3bf9a6908c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SQL-DATABASE-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 9019,
+      "sha256": "d340814357eba478ccba681f9b707b8332b0dcc1baf0eb170757a030442fa3a8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/STATIC_ANALYSIS_ENGINE.md",
+      "category": "documentation",
+      "sizeBytes": 1240,
+      "sha256": "3ab0cec47df7a407c4d47b635645d15b411a096973f61d62969214023fc4af39",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SUPPORTED-LANGUAGES.md",
+      "category": "documentation",
+      "sizeBytes": 1953,
+      "sha256": "cc150020dedf97dcccf7082944d6554d3880fe8ae94833552d31520ca5b9303d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/SWIFT-ANALYZER.md",
+      "category": "documentation",
+      "sizeBytes": 8010,
+      "sha256": "f723ac62a064689fc0c7c4d8f76ce715eceafa328d10d7f4128682480b045309",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/TENANT_ISOLATION.md",
+      "category": "documentation",
+      "sizeBytes": 647,
+      "sha256": "a7c62a79a19a3f9a4e77a9ccbde3f0a7e8ec4a9e8760a186b8effedd90ccf5b7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 3559,
+      "sha256": "92f6737303da151c56d00852d786a349d13954e4ef0a2a1cdf79129be39a3422",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/THREAT-INTELLIGENCE.md",
+      "category": "documentation",
+      "sizeBytes": 6381,
+      "sha256": "9dd070dabda12367e48df3208271742ba5e8447c5171cb0cd679d9a022738a38",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/THREAT_HUNTING.md",
+      "category": "documentation",
+      "sizeBytes": 579,
+      "sha256": "6fc56bb73dd80dba3dec5c213213f43e1e584977b9c62afef49a7a6783351bdd",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/THREAT_INTELLIGENCE_CORRELATION.md",
+      "category": "documentation",
+      "sizeBytes": 1042,
+      "sha256": "9a2e68e8a8460f2112ca47336ba7956a98d56be09f2b7fcf90b2aa06313942d9",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/TLS_CONFIGURATION.md",
+      "category": "documentation",
+      "sizeBytes": 852,
+      "sha256": "97019045b2bbf2080d7d8a64a71ce083fef6059028b7dd58fb77f5963ef55666",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/TLS_SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 879,
+      "sha256": "19966ddf3177f9c74659eaa768b4f7fd21d1e4b7620200b5207a6ad371488330",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/UNIFIED-ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 4360,
+      "sha256": "b0b3aa4ccb8b4bc6ed0c0da7f92fa3004b7af3f2eea197f7fb3c4a428af66bd9",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/UNIVERSAL-SCANNER.md",
+      "category": "documentation",
+      "sizeBytes": 7732,
+      "sha256": "f7833e7d22e3c149e5d353edac5d4558a486a2992237983e7e27ec131de33698",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/UPGRADE_AND_ROLLBACK.md",
+      "category": "documentation",
+      "sizeBytes": 884,
+      "sha256": "badf5888ec099863f6585f8324adf1bae072589ce36e860937c651c1b5345df0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/VERSIONING_POLICY.md",
+      "category": "documentation",
+      "sizeBytes": 729,
+      "sha256": "f05200bb016749b634fdd128bfd4b23a67e1a79c2588749d460af7d7902da5bc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/VULNERABILITY_VALIDATION.md",
+      "category": "documentation",
+      "sizeBytes": 1097,
+      "sha256": "b987624ffe6110f6ac12868f2b052b3ef4bb9269f11b397d5443006415576d7a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/WEB_PWA_RELEASE_GUIDE.md",
+      "category": "documentation",
+      "sizeBytes": 740,
+      "sha256": "a18b7387abed49711ad907189e4c97f8dad888b423bb2012985911d00afbb1e8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/WEB_SECURITY_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 1189,
+      "sha256": "3c5f61ea1d684bb4c0b85879ec4f9040032248e055242d6963acd25f8ef3440b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/WORKFLOW_ENGINE.md",
+      "category": "documentation",
+      "sizeBytes": 1696,
+      "sha256": "2b0f6eaa6204806b08a8b6c53ec24851ef7ab731b32dafbf75a97c09f36302db",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/YARA_INTEGRATION.md",
+      "category": "documentation",
+      "sizeBytes": 874,
+      "sha256": "5feec05d000576a491e0ed55ceb3bf1c679774f7374c2cfbf7171e74a2c4d39d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/ZERO_TRUST_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 633,
+      "sha256": "d1030da3660cd111b237c903364c6de8f25fdf191c3c85a6afbf1f864dbfcedb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/ACCESSIBILITY.md",
+      "category": "documentation",
+      "sizeBytes": 1527,
+      "sha256": "89acb9e35a150e0d9927e48265be017480a13e3c6f6fc3a3159c39053d847b98",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/ANDROID_UI.md",
+      "category": "documentation",
+      "sizeBytes": 1717,
+      "sha256": "4d6fe59cd83c232552cb63a11cbaf3c06d0baa87656d81a3ed6e2a38fbb8bac6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/BRAND_GUIDELINES.md",
+      "category": "documentation",
+      "sizeBytes": 1107,
+      "sha256": "30615b1843765f67c0ed64723c2ab26f553277ba3dafa2feadb601a4fc304865",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/COMPONENT_LIBRARY.md",
+      "category": "documentation",
+      "sizeBytes": 1695,
+      "sha256": "d8d11170815019224e280fc25c6af875fff6c9f12981295e7c44dd883e8f7f1b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/DESIGN_SYSTEM.md",
+      "category": "documentation",
+      "sizeBytes": 1624,
+      "sha256": "ae9c05e63bda8602f2a1f9b7906758c8ea1ea1db7713bf8f68e313263d30938b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/DESIGN_TOKENS.md",
+      "category": "documentation",
+      "sizeBytes": 1731,
+      "sha256": "0f9e3390ebd8c140c8d9c81ad33032a30af0bec58bcf9ebf676bf482fdddaa18",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/LOCALIZATION.md",
+      "category": "documentation",
+      "sizeBytes": 756,
+      "sha256": "592de0b60476316cc950dfa2cb874e019986013595d3ecc10524ee88cc7018d6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/NAVIGATION_ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1743,
+      "sha256": "da866fc7b1ff20f09c3d37a1f7e1a20df24cbd21901239e63ae09c638d3c8d72",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/RESPONSIVE_LAYOUT.md",
+      "category": "documentation",
+      "sizeBytes": 1108,
+      "sha256": "76268d0698a96487828f07a3f42d284eba0eb8db17cbddb7b5137bc528bdfd1a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/TYPOGRAPHY.md",
+      "category": "documentation",
+      "sizeBytes": 790,
+      "sha256": "ec5de23384f051e5f4461ed80fb2f19d13fea13223ee1c41394c1c82ff7df192",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/UI_REDESIGN.md",
+      "category": "documentation",
+      "sizeBytes": 3356,
+      "sha256": "8cc1839b2f57da89c1e13d1f607ce6691661e768835fbd8d2afcebd662a497cc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/UI_TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 1371,
+      "sha256": "1264237e6c89d641fc841cb7a0fd87392d6048972987cd7482107cb11ad2962c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/UI_UX_AUDIT.md",
+      "category": "documentation",
+      "sizeBytes": 1510,
+      "sha256": "295d179d266663994180ff4e595a9b6c8cbaee8e34a51c279b0494e7b4a7716a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/design/WEB_UI.md",
+      "category": "documentation",
+      "sizeBytes": 1335,
+      "sha256": "a16bb5ff299e50d093993fd54d8ed6919cc33860b1c828408e4e17fc128ddbd4",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/API-REFERENCE.md",
+      "category": "documentation",
+      "sizeBytes": 1610,
+      "sha256": "30dffb08e27da53a069ea324bc9986c06ffd524ea77892664934741a9ec97fc7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/ARCHITECTURE.md",
+      "category": "documentation",
+      "sizeBytes": 1741,
+      "sha256": "74329b487b262209d44132de052260aefddefb352fd889fcc833504bd0ae5ee1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/GETTING-STARTED.md",
+      "category": "documentation",
+      "sizeBytes": 1528,
+      "sha256": "be08df7e3db7d126747bd722e26b8f5e063667be2576ac7eb9c567249098a5bb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/MANIFEST-SPEC.md",
+      "category": "documentation",
+      "sizeBytes": 1260,
+      "sha256": "b5cc9e5cf32ff3f47848b6087177ae95bacb9726a86bafd2a7a8d69feb90c0a4",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/PERMISSIONS.md",
+      "category": "documentation",
+      "sizeBytes": 688,
+      "sha256": "7beb4111035947d6a7f87b9f5ae6e297a8b8d0ccebbb3f631079aaadfebdb67f",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/PUBLISHING.md",
+      "category": "documentation",
+      "sizeBytes": 987,
+      "sha256": "7a8da2cdac327b2ee8eb75123ba350851e8de8c433da1b8b52bc1d722e1d9ab4",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/README.md",
+      "category": "documentation",
+      "sizeBytes": 652,
+      "sha256": "b3653418a37f9d6f628a6f88dbfed64707f7320ed4461c493b0c2bd8edf5a868",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/SECURITY.md",
+      "category": "documentation",
+      "sizeBytes": 1658,
+      "sha256": "f641c37809cb60e7ea27be5e57921c336000df38f4ca68686e46298d7f4d3f10",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/TESTING.md",
+      "category": "documentation",
+      "sizeBytes": 889,
+      "sha256": "df0a564f4ce1fdd8dbcc283cb5a4b52af3f9787b3772af42567db58915588a60",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/plugins/TUTORIAL.md",
+      "category": "documentation",
+      "sizeBytes": 890,
+      "sha256": "02162276b1821d281883652916bd694bf96b2339460378ed05727ddc445943f3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/01-server-failure.md",
+      "category": "documentation",
+      "sizeBytes": 1075,
+      "sha256": "18dc77b38c0f5efbcb7d3cbbb86b14af4f438e6d3dcc156950c04f77654d1f3d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/02-database-corruption.md",
+      "category": "documentation",
+      "sizeBytes": 1048,
+      "sha256": "1e35b45dfdc5c33a5479fbced2da575847824ee1828a95e6896c95c2e7942da8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/03-storage-failure.md",
+      "category": "documentation",
+      "sizeBytes": 990,
+      "sha256": "7442bef5b0fccfb646c549c97355dedddae62ff377c444484e2d531652b6bb5e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/04-backup-restoration.md",
+      "category": "documentation",
+      "sizeBytes": 1064,
+      "sha256": "7eb3b7eb31f95e72f5b069fb341babc63a311d7206fdd1c07ce5cdde81293ffe",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/05-api-outage.md",
+      "category": "documentation",
+      "sizeBytes": 967,
+      "sha256": "19300a59d2201ea3bcaaa5c3967620d69ea39729353aad6e4551dc60dcf367d7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/06-worker-outage.md",
+      "category": "documentation",
+      "sizeBytes": 976,
+      "sha256": "5f290fbed882a3fa3dc1e255eb736f69e1155946b7abe8a1073f6ee7a73e860e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/07-network-outage.md",
+      "category": "documentation",
+      "sizeBytes": 977,
+      "sha256": "626a0550beeae9d225c48f4ab935909c82ecdabca982c47421245a80d2955165",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/08-credential-compromise.md",
+      "category": "documentation",
+      "sizeBytes": 969,
+      "sha256": "46417dd8c50d7f2b49c87ec4ff431cf5eb84c8efb94422bcbe1ecab2c1275ca7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/09-failed-deployment.md",
+      "category": "documentation",
+      "sizeBytes": 1099,
+      "sha256": "e5c05069f16c766588f791b3538d029845b439ce00d9042205e76e8890398435",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/10-ransomware.md",
+      "category": "documentation",
+      "sizeBytes": 1014,
+      "sha256": "ed8cca1c1368983e033cb517ae9066cc6abb54ce69f7b92aae085a28f4ed7285",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/11-tenant-data-recovery.md",
+      "category": "documentation",
+      "sizeBytes": 1046,
+      "sha256": "4da5d4232c51e5b7f1fd7b725aaa42d0b5ce31cfe03318db71c6eef91da1eb46",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "docs/runbooks/12-full-infrastructure-restoration.md",
+      "category": "documentation",
+      "sizeBytes": 1068,
+      "sha256": "42482aca24aafb0c711aaf676ed4c6fdcab958ea17ac7b249502c9d6b24ff854",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "go-engine/README.md",
+      "category": "documentation",
+      "sizeBytes": 1018,
+      "sha256": "42a30aa53c59afa0e9a90b3320c0dcdbd499e7571c784a02a8cc80991264e5ab",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "go-engine/analyze.go",
+      "category": "source",
+      "sizeBytes": 5220,
+      "sha256": "d059fbb323b752dba7efe73d37cf1c6b26de4a7d960533ca1f8a17ef7171258f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/analyze_test.go",
+      "category": "source",
+      "sizeBytes": 7447,
+      "sha256": "7b7baefed4820f2d0fc5c9b9b687e2db56954d351445173ccb7764606f166eb6",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/build-go.sh",
+      "category": "source",
+      "sizeBytes": 1576,
+      "sha256": "73264849ac7fac08c538541e1b786a40deb9e97c49092c56f9c09ce3e92003cf",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/cert.go",
+      "category": "source",
+      "sizeBytes": 5308,
+      "sha256": "5e562cab166f1566ba146bf544dc8bcd80bbaf6173d63b6095c3baf1a20897c4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/dns.go",
+      "category": "source",
+      "sizeBytes": 5429,
+      "sha256": "6863dd98be24a108bbf18959535eeac9066e9dd6e0c4e97dd0ec121ff5288615",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/go.mod",
+      "category": "config",
+      "sizeBytes": 35,
+      "sha256": "7c4f5a16391d91343a0bf1233ccdf27dabc40b6fac4d4b0fb3fa4bc2761a1c6b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "go-engine/headers.go",
+      "category": "source",
+      "sizeBytes": 5081,
+      "sha256": "0423171c33ccba4e9c346147cb3c59fdb59599f57c7723480d3dd680ea9f8cef",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/jni.go",
+      "category": "source",
+      "sizeBytes": 1612,
+      "sha256": "75d810907e23af3ff6a7e7055aab4d60f5d17d75f7d4d9e61a80a4150544dee3",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/live.go",
+      "category": "source",
+      "sizeBytes": 10196,
+      "sha256": "35e5d7e87259755deaec2ea2c665d485c01a5200dcd266f8e82ef69de2da1c00",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "go-engine/live_test.go",
+      "category": "source",
+      "sizeBytes": 4202,
+      "sha256": "ae78c538a311a054949e98cf3bd6d2c5918a9c42fa079c3a4b017ab79d84338d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "gradle.properties",
+      "category": "config",
+      "sizeBytes": 187,
+      "sha256": "fca87101b897646a0e94cf6e3fd07cac61ea9f35a059aaf6b78b560d45eeca33",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "category": "asset",
+      "sizeBytes": 43583,
+      "sha256": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "category": "config",
+      "sizeBytes": 340,
+      "sha256": "fe90ff0d9944879f591a8c37b6dbaf5046d1051ccbb6b26b22081692c321f432",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "gradlew",
+      "category": "source",
+      "sizeBytes": 8762,
+      "sha256": "a3648413b47ef77af21d5ebc36c687c7d103aaef3e17f33de7d4f080a6f300a3",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "gradlew.bat",
+      "category": "source",
+      "sizeBytes": 2966,
+      "sha256": "57931b17dd228e5c24dac90e815d0bf82477e831a4618dfab4136f5446b42a9f",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "keystore.properties.example",
+      "category": "config",
+      "sizeBytes": 177,
+      "sha256": "5de73b2d7cc4e505dbbd22f513230e8aa024c257db2043cbd77632759bed690d",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "release/versions.json",
+      "category": "config",
+      "sizeBytes": 769,
+      "sha256": "a642655e5f770b3cdcf620a6a557c0731dcd3ba7f3f62b2f41f7f2f1b17c2656",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "rust-engine/.cargo/config.toml",
+      "category": "config",
+      "sizeBytes": 533,
+      "sha256": "5d479c516220ae1b071d26da6a8ce0b8e848ba11b7f32391bba129d29c122c68",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "rust-engine/Cargo.lock",
+      "category": "config",
+      "sizeBytes": 160,
+      "sha256": "081f521d0c6e961e3d0ec5347f430c0b4ab890bdbbbbf92b534394da991eebe8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "rust-engine/Cargo.toml",
+      "category": "config",
+      "sizeBytes": 579,
+      "sha256": "2b132b2bd46b328f9f4ba9210e22def893f16c99f67bece10b469b7fa8d5016a",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "rust-engine/README.md",
+      "category": "documentation",
+      "sizeBytes": 1608,
+      "sha256": "b6ee53bdb10de046ddd29edb2347f426ff5e65ca7f939e7d38615e7206ee3384",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "rust-engine/build-native.sh",
+      "category": "source",
+      "sizeBytes": 1525,
+      "sha256": "d4e1768d70069a9e6be4c0572df1a35ba99325279cbe7bf9e96b44d868780f2b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/build-wasm.sh",
+      "category": "source",
+      "sizeBytes": 1162,
+      "sha256": "0e9afd3e04ccd1f428dec52dce1e1196006965b4654cc215629acca06e19ae93",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/examples/bench.rs",
+      "category": "test",
+      "sizeBytes": 3480,
+      "sha256": "530fe32cf6441da404d452c28f19a0f2948d40b254af7640e289990be251c4a2",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/examples/schema_dump.rs",
+      "category": "source",
+      "sizeBytes": 668,
+      "sha256": "0cc6b7c659628607a2c4de9c7ebd9570a5e4260651e883b77ff5c936f92a39ab",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/core.rs",
+      "category": "source",
+      "sizeBytes": 1128,
+      "sha256": "150e7b3763922c4de0b37e9045017305f31dc7ac7045dfe7381e80b9cc898b74",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/domain_analysis.rs",
+      "category": "source",
+      "sizeBytes": 9621,
+      "sha256": "0f2520f75a4526b38dcabbe724e21caceeaf460f8f7b8b56d46e324edd28f2ea",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/error.rs",
+      "category": "source",
+      "sizeBytes": 1381,
+      "sha256": "edf8adb29ef874d411212daff616f7dd137a52af4015b85ba9426c4940f6d958",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/file_integrity.rs",
+      "category": "source",
+      "sizeBytes": 7567,
+      "sha256": "e96ad8cb7dfca225b32270d338b206fb31680492d19fdf5014250f1e19ba4208",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/hashing.rs",
+      "category": "source",
+      "sizeBytes": 13143,
+      "sha256": "707ce398adc61c1b802348b426fee0a5bc37084bc38c1fd05dbe118878adea51",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/input_validation.rs",
+      "category": "source",
+      "sizeBytes": 4106,
+      "sha256": "3e24343d45c38995d4c008b7e3975af03cc65087eb81e5348c2b45b848974161",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/lib.rs",
+      "category": "source",
+      "sizeBytes": 19571,
+      "sha256": "85f085a885aa525104d0fd023361af0f35cfac3d89238101c4c4e53366a97b2c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/models.rs",
+      "category": "source",
+      "sizeBytes": 10358,
+      "sha256": "81d2398a58df3adc70536a4445362e75bb677432a9c7e97d6d5be86beb8745bb",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/pattern_engine.rs",
+      "category": "source",
+      "sizeBytes": 8437,
+      "sha256": "a5ac7dce236a29cebc7efbdb300325effc25fa82712a5a3270c1d996a2a044aa",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/phishing_detection.rs",
+      "category": "source",
+      "sizeBytes": 3849,
+      "sha256": "77040ed39888c08258924c07db63458e4c6261ba7fa486ac1a422ea005d5c966",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/result_schema.rs",
+      "category": "source",
+      "sizeBytes": 9277,
+      "sha256": "1e86a2edff26c48fd27d7d434b44fed9cdb540e9513f1a43600eabf29bcbee2e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/risk_scoring.rs",
+      "category": "source",
+      "sizeBytes": 2676,
+      "sha256": "fb2d7128711028ef515bee73cd59f658a26347c71a596c8357d1f86942099f98",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/threat_intel.rs",
+      "category": "source",
+      "sizeBytes": 5528,
+      "sha256": "b38dae3e0bb3905b04cf012f42250c06ced9b251c1c1431693a075c6532dd579",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/url_analysis.rs",
+      "category": "source",
+      "sizeBytes": 22783,
+      "sha256": "6261661a119b415147316f83f5ece7dc21f2040e52ea94efb9e581f1148ef98b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/src/wasm.rs",
+      "category": "source",
+      "sizeBytes": 4294,
+      "sha256": "5f86066a6a36d596519819b799405a4d2503a4d4428beb097e430190d6041f64",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/tests/engine_tests.rs",
+      "category": "test",
+      "sizeBytes": 13942,
+      "sha256": "0b67a4f381d32d7dc7d0c7a3e3ff405fb6aa8baf672508b8bf8616ca84981da4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/tests/phase4_tests.rs",
+      "category": "test",
+      "sizeBytes": 9790,
+      "sha256": "84e8f05825dce5974735653f6ed53c570d258988d2155e104f6481d19215b394",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/tests/phase6_tests.rs",
+      "category": "test",
+      "sizeBytes": 2350,
+      "sha256": "cc0d6c188a81121bcf59e9f207231b10fa983a93e2ea63b8a9474220a1175be9",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "rust-engine/tests/phase9_tests.rs",
+      "category": "test",
+      "sizeBytes": 6662,
+      "sha256": "bd9c8fa4ffd12ef43a9ade8da5b6648a1cdbe893b077ccbf3fb2a2677fdcf626",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "schema/README.md",
+      "category": "documentation",
+      "sizeBytes": 1932,
+      "sha256": "c93724e23498a3d0d920404b9c590a5dea61bf03665991909966591ac791ae12",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/examples/api-result.example.json",
+      "category": "config",
+      "sizeBytes": 5439,
+      "sha256": "f77535177cfbe9c5132056c7dd89947ba7739f1814a387e68e3b4983030377cb",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/examples/forensics-result.example.json",
+      "category": "config",
+      "sizeBytes": 1082,
+      "sha256": "1a4281b2f600269b29ea8845dab54b0fd519255826c09e35db5c438533215057",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/examples/intel-result.example.json",
+      "category": "config",
+      "sizeBytes": 1599,
+      "sha256": "62f569c3d67b8a1102fff3c3ea6ac040f30dc9404cf0a54000e4178680e1e5c8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/examples/priority-queue.example.json",
+      "category": "config",
+      "sizeBytes": 16662,
+      "sha256": "69e2b69363a220cac61aaad183a4bbae6de2f855a750b4d47c5a19ef66b8b33e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/examples/url-result.example.json",
+      "category": "config",
+      "sizeBytes": 984,
+      "sha256": "a6cbac84468ea26f655d2bad166943b6cd8f7e470b9e35ba50ecccd6951fede7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/hdr-rules.json",
+      "category": "config",
+      "sizeBytes": 9752,
+      "sha256": "69da2eb29215aa676fc4aec88aa367f9fb986be6bed6ef2c77b3131dd4e1bcaa",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/result.schema.json",
+      "category": "config",
+      "sizeBytes": 4464,
+      "sha256": "ed5998e8bbd12b4243b56f302e90abb7f1c1759331f22df7c9e42c2f35fdfb1c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "schema/test_hdr_registry.py",
+      "category": "test",
+      "sizeBytes": 3415,
+      "sha256": "18869a8e3179f92c08d16ad7d4f7c4cd7e4451f47a5d39559e888514ed822612",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "schema/validate.py",
+      "category": "source",
+      "sizeBytes": 5250,
+      "sha256": "a0c719d671113b045a642f5b6ecaef4b24c865778cf08a9d3ad2f597af5692e4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "sdk/python/safephone_sdk/__init__.py",
+      "category": "source",
+      "sizeBytes": 5747,
+      "sha256": "e67af053b2937d5123581365f383e869151162b6c6edb67c33b680821d74655d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "sdk/python/test_sdk.py",
+      "category": "test",
+      "sizeBytes": 2004,
+      "sha256": "a24fa4436b68611be80ad6fc1eccb33b541dd9c35f4b7c4a51a7eb7c41d0759d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "sdk/typescript/index.d.ts",
+      "category": "source",
+      "sizeBytes": 2667,
+      "sha256": "a6885965cf6cec6a9170fca22c588faa9d9f2acc6ecf5ab3aebc12ef39a3102b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "sdk/typescript/index.mjs",
+      "category": "source",
+      "sizeBytes": 969,
+      "sha256": "2b5f794bb3bc8dae4f626cbe439115bd7660b2c2b92d44fdb6634b4667f9f7ec",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "sdk/typescript/package.json",
+      "category": "config",
+      "sizeBytes": 366,
+      "sha256": "8a9cd284886ba5d730a5b7b86031ed6b62c3d087c15c454b18592f58cb35080e",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "server/bin/safephone-server.mjs",
+      "category": "source",
+      "sizeBytes": 5183,
+      "sha256": "3ffbf8f5437eafe577986c73ce39c9a1bd6e8a8778a41fe945002ad1e6059aa8",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "server/package.json",
+      "category": "config",
+      "sizeBytes": 473,
+      "sha256": "55f26aef82c5e35a0d9903f57d3489e456d74765271f2522c3377413b9435a99",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "server/src/app.mjs",
+      "category": "source",
+      "sizeBytes": 72254,
+      "sha256": "ab71a4d61b0c441c592652a5db5e8edb07e82e92cbb71f1e1cf6a5e51f741d6a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "server/src/bcdr.mjs",
+      "category": "source",
+      "sizeBytes": 3947,
+      "sha256": "fbed3e6893a29aa8da3e98278b07f3b3da255c495cbea97070e26887bf10b195",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "server/src/store.mjs",
+      "category": "source",
+      "sizeBytes": 10267,
+      "sha256": "fed10dc98b92d4e3937c86926a8e90d35077ca76a5ba2c9bc6db0545310121da",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "server/src/util.mjs",
+      "category": "source",
+      "sizeBytes": 4847,
+      "sha256": "a9a682cfdbb06630bd1080c752af872871e4bf83a86a002c690530a379101dd4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "server/test-server.mjs",
+      "category": "test",
+      "sizeBytes": 30900,
+      "sha256": "0b5c78ebd26a076ffe918f20c36ddff0ed3a5699ea4ae09c08c9ba20d54ce0e4",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "settings.gradle.kts",
+      "category": "source",
+      "sizeBytes": 407,
+      "sha256": "b89dedfc32a298ab5b934504cf3010c22adae119dc14e1e8ebd7a9bb8f4b39b5",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "threat-data.example.json",
+      "category": "config",
+      "sizeBytes": 323,
+      "sha256": "5d67b6b6843f9b908e623b1c1477d6f2c8f8365aa9b252f4bbc5df66a7f573da",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/design/audit-screenshots.mjs",
+      "category": "source",
+      "sizeBytes": 7525,
+      "sha256": "99d3d173ce85718657a00c6f2f1aee4e30ea7111d86bf6d35714078462205812",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/design/generate-tokens.mjs",
+      "category": "source",
+      "sizeBytes": 5006,
+      "sha256": "a7a0617759da3079e4efe9db5063db630b844301b3671ee79f6575776bc81dc1",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/design/redesign-qa.mjs",
+      "category": "source",
+      "sizeBytes": 8360,
+      "sha256": "9ee62d06b0efa5f8cb55595e7f760a1a92da09c571b8e09f99dcb9e6d75f323e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/generate-sbom.mjs",
+      "category": "source",
+      "sizeBytes": 1763,
+      "sha256": "c6f6450e30d1e3a9fbe734f0d2ea3f946460f7120fea92d108f38a720ddb2294",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/lsp/safephone-lsp.mjs",
+      "category": "source",
+      "sizeBytes": 5667,
+      "sha256": "ead1dcf3957054841584b5fb9c27a7eb6cb3e76edbf06a6661da6e04ea9c5115",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/ownership/apply-headers.mjs",
+      "category": "source",
+      "sizeBytes": 1470,
+      "sha256": "7a92db439e85ed6eef308acbbca6dad03e26df0f47c8a1b78d18dbcf5fe74dee",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/ownership/ownership-lib.mjs",
+      "category": "source",
+      "sizeBytes": 9052,
+      "sha256": "ff3c03ebb6829b2ce89a2141cc7fa5986a4b4f79741d2f6db70a4fe431c59897",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/ownership/release-checksums.mjs",
+      "category": "source",
+      "sizeBytes": 3336,
+      "sha256": "161b42d112b3d966400c01416a044b47ef95f4b8ebb54f551261f5a082677c27",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/ownership/sign-manifest.mjs",
+      "category": "source",
+      "sizeBytes": 3361,
+      "sha256": "746bb6746d3848d47a1aac6bae695f2e07baa225e1f25413a42e58302cb19b44",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/ownership/verify-ownership.mjs",
+      "category": "source",
+      "sizeBytes": 8862,
+      "sha256": "2c573ebfd380ddc7eaccd2aa25daf483df0cc4dd2594347c39e030ff5cc6e471",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/plugin-cli/examples/http-link-checker/README.md",
+      "category": "documentation",
+      "sizeBytes": 208,
+      "sha256": "228c9a1ddb4c3a1cac355efd33508ecc1aa9c11102d6fa52b41015465a690779",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/plugin-cli/examples/http-link-checker/fixture.json",
+      "category": "config",
+      "sizeBytes": 47,
+      "sha256": "931d704d0d3a5eef6145a69c1b832e4e0abed91ca90125c1b1bea9d9e0e0d243",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/plugin-cli/examples/http-link-checker/plugin.js",
+      "category": "source",
+      "sizeBytes": 1104,
+      "sha256": "5bd60b4a58049213310caf4d3fb9788c34cc678ffb0e25e0dedca2ad65ba4df6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/plugin-cli/examples/http-link-checker/plugin.json",
+      "category": "config",
+      "sizeBytes": 575,
+      "sha256": "195530667f9e42982fc609d0d66401c916b452d79cac5ae688a912255f3d5ec7",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/plugin-cli/safephone_plugin.py",
+      "category": "source",
+      "sizeBytes": 24288,
+      "sha256": "b0bd55c90fca7b0bc3763eae6702ed52863edec74d593d8d9eb2d694d577a782",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/plugin-cli/test_plugin_cli.py",
+      "category": "test",
+      "sizeBytes": 5218,
+      "sha256": "870c7687236fe088896fc9487859c161f2982d14fd3bdcb6660a18f1dd17ac8e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/release/prepare-release.mjs",
+      "category": "source",
+      "sizeBytes": 9690,
+      "sha256": "5e6a40024ec8bf4936aabdaf3f5accdb702a02c6edf15559980cdcea9ae447ad",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/release/release-lib.mjs",
+      "category": "source",
+      "sizeBytes": 18956,
+      "sha256": "21577ee1cb11200bcdff35e8b3b85e2dba108ef3760d1bffa9e155fe6f86ec32",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/release/test-release.mjs",
+      "category": "test",
+      "sizeBytes": 9860,
+      "sha256": "5404e4ef201659bf76fde5d8f48ec498a798d6b7c94cfa3b4e2e39fa83c1bc25",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/safephone-cli/safephone.mjs",
+      "category": "source",
+      "sizeBytes": 32714,
+      "sha256": "03342502bb618daa6a679cd9c058c0052a50d4f19b90d683f3496d4f49464fc3",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/safephone-cli/test-cli.mjs",
+      "category": "test",
+      "sizeBytes": 13044,
+      "sha256": "d9696927937b4a7723704dabc5b41fa97a4a4a6e9a76c0609bea515b39a92206",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/secret-scan.py",
+      "category": "source",
+      "sizeBytes": 4781,
+      "sha256": "a40a19c69b548a12df2b1f824a11e621170c2438d3f7ab816d16714ef899ae03",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/vscode-extension/README.md",
+      "category": "documentation",
+      "sizeBytes": 637,
+      "sha256": "0902a7e1cd46bfa36b19124b6a7b9e41664e91ccfe807d93cf80184cb96806f0",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "tools/vscode-extension/extension.js",
+      "category": "source",
+      "sizeBytes": 3741,
+      "sha256": "7f4b52216ce701ad99a2069be34a3bb7525e770cfb8ee398ca296a64eea6659f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "tools/vscode-extension/package.json",
+      "category": "config",
+      "sizeBytes": 1323,
+      "sha256": "16aaa3d74e8fa870f1d7a802302c8ce8894619538e760ed7dbe8f5c5b3056a68",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/README.md",
+      "category": "documentation",
+      "sizeBytes": 4239,
+      "sha256": "e921509e40cc573009dbba345524ac8ca659e7b694aa3922f6a8434f778c8870",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/bench-phase59.mjs",
+      "category": "test",
+      "sizeBytes": 8211,
+      "sha256": "8d2611305713850a55915992a57b6f959521b1310ca0c09c6953464c90121b86",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/bench.mjs",
+      "category": "test",
+      "sizeBytes": 3002,
+      "sha256": "71b877504191ba3c4eecebd578dd1714f41ecb2b316c951ee3b3c0ad5dcdb9ec",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/build-preview.mjs",
+      "category": "source",
+      "sizeBytes": 3807,
+      "sha256": "be385fea027023b1691df99f1bf544b2a81e2fd1d88d840ac5de044b5fc86bf9",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/build.mjs",
+      "category": "source",
+      "sizeBytes": 4642,
+      "sha256": "a402cd7bd41d348d2965c1fe9ccedb01704b34c3472e0414eeae18764175ce08",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/index.html",
+      "category": "source",
+      "sizeBytes": 126873,
+      "sha256": "7448a8b6341a59c096229a84022f35cd06915e65a6a3efb67a5eda91171c848f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/package.json",
+      "category": "config",
+      "sizeBytes": 1998,
+      "sha256": "8df0ffe39cd794a7255baff0b485dba54dd3ac3193f4d5ca4ac1e7c017d16c44",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/apple-touch-icon.png",
+      "category": "asset",
+      "sizeBytes": 4090,
+      "sha256": "395e30740323dd1c99f7db8ed0e88526717be44528285e57fa085de7a1b037de",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/favicon-16.png",
+      "category": "asset",
+      "sizeBytes": 572,
+      "sha256": "8a91be31869d8bd2a094e2d8f84e2475e6589063e0d300345338fc119f019ddc",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/favicon-32.png",
+      "category": "asset",
+      "sizeBytes": 1156,
+      "sha256": "f4a37e89607f6891e0d1d756047c1dab40dd36c80471323fd6ecf7ed71961d40",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/favicon.ico",
+      "category": "asset",
+      "sizeBytes": 3831,
+      "sha256": "b2ec631eff82deccac240dcd134cc8d3cdea328ab3261bfe737b99b1efe2ce47",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/icon-192.png",
+      "category": "asset",
+      "sizeBytes": 4163,
+      "sha256": "3a2a816b7534ab72697770b4c2fc833f55527359d8ebbc871e082f404aed90e1",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/icon-512.png",
+      "category": "asset",
+      "sizeBytes": 9797,
+      "sha256": "dff6cf28d068b2984c9b6701f358a862fc58f4ff01d337a0807228f08bb9557b",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/icons/icon-maskable-512.png",
+      "category": "asset",
+      "sizeBytes": 7986,
+      "sha256": "6d9396bb8bd5ea2a88068fd73652a83b072b113183f85af105affaa1fa9dedc6",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/manifest.webmanifest",
+      "category": "config",
+      "sizeBytes": 871,
+      "sha256": "4d0bc2b19755ae5799d2bd89eb3ae38e18abc8669d9ecfbec636ae4e97fbcf47",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/public/sw.js",
+      "category": "source",
+      "sizeBytes": 2962,
+      "sha256": "f0a0962677d5dc844e0f7f6790981c383f417d2be0f38bb29998c898cc1ffb58",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/api.ts",
+      "category": "source",
+      "sizeBytes": 76495,
+      "sha256": "4f3cb52ab8a4c5b52f364e93289fb2bcbbd9e793193def1a2642730589509493",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/automation.ts",
+      "category": "source",
+      "sizeBytes": 86222,
+      "sha256": "bae1edf771b627fb0b5085185e26c2797a49d6aff5f09f27a318b60f54c0400f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/bash.ts",
+      "category": "source",
+      "sizeBytes": 158820,
+      "sha256": "0447e40336274c31e46c04f3984fdac63bfbb9c7c6c248a80aa081a5915eab8f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/cert.ts",
+      "category": "source",
+      "sizeBytes": 14884,
+      "sha256": "4ff176ad898e27cd5854f592b6041517b362553a2f5e79f9b4df5bc8529ecba2",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/cloud.ts",
+      "category": "source",
+      "sizeBytes": 124322,
+      "sha256": "377d4c73fc4ff019c5f21c3ba7423537df9f4e28ae6645caf02d652f84eb436b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/crypto.ts",
+      "category": "source",
+      "sizeBytes": 51216,
+      "sha256": "e8bd6367923f69cc1fc262f9860f364aaccfa2c8110691850b5e19bc5820c5f8",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/csharp.ts",
+      "category": "source",
+      "sizeBytes": 255326,
+      "sha256": "fdcc13c805829d7376b9c89a79c88be20b592b03eb23f7d6c5bfb11b1c8fae48",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/cxx.ts",
+      "category": "source",
+      "sizeBytes": 220010,
+      "sha256": "b471ce3a59d2bea9130650c0875d57019c29d01fbc6943d7e038fbde9c6e8b8e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/dart.ts",
+      "category": "source",
+      "sizeBytes": 251873,
+      "sha256": "b70a9a2c588be488bb314488759b5e5d3f9e1024176650e7190c83c0e9151d92",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/devws.ts",
+      "category": "source",
+      "sizeBytes": 35604,
+      "sha256": "3be8c123008302e6d949b6863d67a9d7f2ee3c8be679f2849e4a8c8b44ec1696",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/dr.ts",
+      "category": "source",
+      "sizeBytes": 15810,
+      "sha256": "ae93f4ccd33c70bf22ec39e27dc56b551e38f4868bb98fed2df9c32f04ca0b51",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/engine.ts",
+      "category": "source",
+      "sizeBytes": 6295,
+      "sha256": "527decad821d1b080b500b9a0ba106a3ca2e6f39c9615bd6d5a46aa26d5b2f9b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/enterprise.ts",
+      "category": "source",
+      "sizeBytes": 50895,
+      "sha256": "2780a6e827b13be3a8122e53d461cc9f1cac0ef3c994f86072be9cd51b59703a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/fleet.ts",
+      "category": "source",
+      "sizeBytes": 4897,
+      "sha256": "a5cf58913e14201ca0cba09ad1c942f3465fd166fd9d0e0e29b11f867cd965ee",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/forensics.ts",
+      "category": "source",
+      "sizeBytes": 65256,
+      "sha256": "8cb0ed9bbf26b145195a25f2eb6dd8e866b79014b7a6e5603c96b5fc2a08979b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/go.ts",
+      "category": "source",
+      "sizeBytes": 161375,
+      "sha256": "cde88a3f48e25dd6209bdd4a883f1b31bbe4e86957914b79832afbf017bf0970",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/i18n-ui.ts",
+      "category": "source",
+      "sizeBytes": 139611,
+      "sha256": "072d09767cc9fe6bd71d5fa57decd90215e8854ab880c47fcb0f7b2ed138eb3b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/i18n.ts",
+      "category": "source",
+      "sizeBytes": 14482,
+      "sha256": "82ee8316e6eab07ee8f2d0e71e62a4eb46c1fc3c55b6aefa2e585af6802849b9",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/identity.ts",
+      "category": "source",
+      "sizeBytes": 48226,
+      "sha256": "d1ac6a7dbb1a21de109705244979b94d4c398c3d7b02fa672455d4ba87875bbe",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/infra.ts",
+      "category": "source",
+      "sizeBytes": 151228,
+      "sha256": "f189ea259abe24ff803857be76f0559f0263d1ea4aa1c7a69befdbf75a5982ab",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/intel.ts",
+      "category": "source",
+      "sizeBytes": 52071,
+      "sha256": "9144a82a6d1d11d04efc7858597393715c37c1f7122a4eadf9c47ddc68e5abb9",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/java.ts",
+      "category": "source",
+      "sizeBytes": 138044,
+      "sha256": "e74f35ce2da4559de5b293b33d9e23c1bb9afec37477c6252a1b8ecd84373fc2",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/jsts.ts",
+      "category": "source",
+      "sizeBytes": 153357,
+      "sha256": "0fc0e2f922206f48b2bbddc51223713f623b0ce772c8aac9e9b36d93d903f5f7",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/kotlin.ts",
+      "category": "source",
+      "sizeBytes": 136062,
+      "sha256": "09e80fe294ebd54cef14a7097ce64d9f4002d5e2c07a6641a449e2d7a5dd0f1b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/lab.ts",
+      "category": "source",
+      "sizeBytes": 69137,
+      "sha256": "1b9ef6b983770b303e5c931bca7c3d1e47e72e336ef37b544e4be2a8eeef4e86",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/main.ts",
+      "category": "source",
+      "sizeBytes": 285991,
+      "sha256": "e9e53958debe680b9fef5d4760118677eb507b55bc0984a759fe47f047caa46b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/malware.ts",
+      "category": "source",
+      "sizeBytes": 91210,
+      "sha256": "ebfb94dc398795f2df5bdfff2e11b317b605dc84ee2fd12fe522737be7ea2602",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/network.ts",
+      "category": "source",
+      "sizeBytes": 62509,
+      "sha256": "1b184ac4bff1d11af4beee59e40a27d11f2f19dfd9b349b8bf5bab7b6854810b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/offline.ts",
+      "category": "source",
+      "sizeBytes": 26145,
+      "sha256": "c33eabdaf8ff7ad7fdfc3b5f246549f391950c9fa7eea02e5c5edf3eb6ca301c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/ownership.ts",
+      "category": "source",
+      "sizeBytes": 4450,
+      "sha256": "ab13db77a31910367dfe77e731790bb7cef03a5a78ed3d7ff0c1ed1e23128ff7",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/password.ts",
+      "category": "source",
+      "sizeBytes": 15927,
+      "sha256": "64998792798131d2306955a0736c45442e9973fa51944173d41542cdf116a5d3",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/php.ts",
+      "category": "source",
+      "sizeBytes": 149115,
+      "sha256": "9bdb0da0c91e248a553fa885b549860c571d336f393cefd6ca5c95ef75d5c062",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/plugins.ts",
+      "category": "source",
+      "sizeBytes": 43355,
+      "sha256": "32a3c856ae6526afdec33cd136b81a9b616e9f407679d945243cbf03e48c54c0",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/priority.ts",
+      "category": "source",
+      "sizeBytes": 17847,
+      "sha256": "5b6d03e4fa92525381ab1c73627dfce74a4d2cc3c11c0f69928c53401de95116",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/python.ts",
+      "category": "source",
+      "sizeBytes": 137613,
+      "sha256": "8f7cbb9a50dc5cc0885d09796a1f22651ec7c0b64e0216fad73e200e90b18697",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/release.ts",
+      "category": "source",
+      "sizeBytes": 8821,
+      "sha256": "d99631ef40bdcfaba5264e0365316664840ea0599991681326297048d8363aa6",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/research.ts",
+      "category": "source",
+      "sizeBytes": 65896,
+      "sha256": "06114db1af0f583ea653166157488844770f37fc16bcf3f848c31e5d389f643e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/risk.ts",
+      "category": "source",
+      "sizeBytes": 47374,
+      "sha256": "3e316aa7d962e5ae5f457a748391006b0909ee668fe4a99d02a01fe378715af0",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/ruby.ts",
+      "category": "source",
+      "sizeBytes": 219026,
+      "sha256": "68b9f0eb565a899b5ce86058823ecdda20993fdfc7bffdb1e0f23f7bd63dea61",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/rust.ts",
+      "category": "source",
+      "sizeBytes": 218416,
+      "sha256": "de2a9b1a10e334e8ab92c6a6ae414a221339164356eedce0dbb16bc298e89bcb",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/sbom.ts",
+      "category": "source",
+      "sizeBytes": 26930,
+      "sha256": "3be9e49a519fac3f9c1569d8448ced8b90c44b4eedbf48a8375349ed27c48b41",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/secintel.ts",
+      "category": "source",
+      "sizeBytes": 69616,
+      "sha256": "86cdbb60c583ce5ac1c6443636b501ebf467371df1d6e3f5f4a0f4d5f1d0db67",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/soc.ts",
+      "category": "source",
+      "sizeBytes": 64546,
+      "sha256": "10fd44958ff9f9b7f47df8ed8efe9243a81f5754154c26f28d331dfcde52a7f3",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/source.ts",
+      "category": "source",
+      "sizeBytes": 115793,
+      "sha256": "911d4a2587bec353a4488fc7fdc11fe4157072ae5fd8bd3a55b0e04977648ddf",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/sql.ts",
+      "category": "source",
+      "sizeBytes": 186888,
+      "sha256": "79ea957434e773fbb88f913ad63d11cf1a9c1baa64eb22d4660acf45301d652b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/styles.css",
+      "category": "source",
+      "sizeBytes": 144368,
+      "sha256": "e7c19f597d3b18cc67dd61a4cf8ad5a73d8b54683cd6ed38350e0a565312dc24",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/supply.ts",
+      "category": "source",
+      "sizeBytes": 82690,
+      "sha256": "4295fb84800401566ecb33e8c9c83207a9e6fbb0ce83497e656f88f81ef91f51",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/swift.ts",
+      "category": "source",
+      "sizeBytes": 223258,
+      "sha256": "f87ce6d2839d01c6ed140afee2f94b73dbc40d9ff798b6ba48b566a9b1d22a5a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/toolcenter.ts",
+      "category": "source",
+      "sizeBytes": 1698,
+      "sha256": "ac837379cc6df0c13fb0a7957c533db894fe424e3c4634b0537b0e1dfd219141",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/tools.ts",
+      "category": "source",
+      "sizeBytes": 43930,
+      "sha256": "d05d003fdecd45c5cb792faa43ebec9f3e06b486f7958c696f71e305740ffbcf",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/types.ts",
+      "category": "source",
+      "sizeBytes": 2554,
+      "sha256": "f4f8743309ddcf6e8263c4ddac08d5de9538f7ef5e612e9ced7563b3452d56cb",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/universal-report.ts",
+      "category": "source",
+      "sizeBytes": 16868,
+      "sha256": "c45a2bc93146595996f1fd25358932afc9460009d7ab3060ac341befb9ce5d0b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/universal.ts",
+      "category": "source",
+      "sizeBytes": 57427,
+      "sha256": "5e56d1c94f2caf2e28db0f3473190bf496620afcaf85054fd332a1e1530c6d3a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/worker.ts",
+      "category": "source",
+      "sizeBytes": 2459,
+      "sha256": "7350398696b89c448cf7cb2355925a656f70de8e5073f02a8c4988513f3277ef",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/src/zip.ts",
+      "category": "source",
+      "sizeBytes": 4558,
+      "sha256": "5f97501d1ac1a951055fd21224a60d7f716667d14fb8bb62d91a04d9324d69ab",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-a11y-pwa.mjs",
+      "category": "test",
+      "sizeBytes": 6144,
+      "sha256": "3725f55f8a4c4a3656735bed5aa0925cf46a8aeec1181276172c7c808c49cb38",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-analyzers.mjs",
+      "category": "test",
+      "sizeBytes": 11997,
+      "sha256": "a30d4c7d0c1a416474a78dd8f6e17c136d583b1a033059d4245b5ca6130df6f5",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-design.mjs",
+      "category": "test",
+      "sizeBytes": 10254,
+      "sha256": "01f5a44b757dcc54ee87360f6f832881fb48640a01d8356e34fb336a55022605",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-developer-center-ui.mjs",
+      "category": "test",
+      "sizeBytes": 9962,
+      "sha256": "76ea798319376c5755a0ea95001ea50d4129e05983e950ea191a2f94a283a39a",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-developer-center.mjs",
+      "category": "test",
+      "sizeBytes": 4530,
+      "sha256": "67de77b45bcaa7f2f1fce9441da43adf51561e48a08c5ce2b0313722312db1a8",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-fixtures/cert-chain.pem",
+      "category": "test",
+      "sizeBytes": 2258,
+      "sha256": "d59a009e3c82b0c7382ac3a472543b89d8d008dd829a9944c51448c0f09260a8",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/test-fixtures/cert-leaf.pem",
+      "category": "test",
+      "sizeBytes": 1151,
+      "sha256": "e5d276579e8dc279e39b39855fb17af8a1e5210f2b4a844ed7e1bba686a6ad8c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/test-fixtures/cert-rsa1024.pem",
+      "category": "test",
+      "sizeBytes": 778,
+      "sha256": "d131c0f455e99a4331ef67583f11853ed25b2b4c5edbf46ee2951bc9fb64f42c",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/test-fixtures/cert-rsa2048.pem",
+      "category": "test",
+      "sizeBytes": 1216,
+      "sha256": "801860dc9a0b3f5863b7f5645b5eb2ed1cf02a7c00d64a52f49a790765877095",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/test-fixtures/cert-wildcard.pem",
+      "category": "test",
+      "sizeBytes": 1159,
+      "sha256": "e010b3faadf6b677c1023aaf838549aff4c4223a216a23aaeb3de946754095db",
+      "copyrightHeader": "not-applicable"
+    },
+    {
+      "path": "web/test-offline-ui.mjs",
+      "category": "test",
+      "sizeBytes": 12262,
+      "sha256": "a855a4116f7f48ac869ec82abb96bcbac95e0af78fda0dc70c37891d7952ade1",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-offline.mjs",
+      "category": "test",
+      "sizeBytes": 13067,
+      "sha256": "9ba1d99b11d3df17a7284aa05060a047d62eddb22e7cb31d2bac0be37ae728fc",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-ownership.mjs",
+      "category": "test",
+      "sizeBytes": 12857,
+      "sha256": "b5b638b7d704fc453eeec3bf28e6e5d53db0c031333b4d5805ef1f4bc17ee98f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase40.mjs",
+      "category": "test",
+      "sizeBytes": 5392,
+      "sha256": "9711320365142773be05f2f71b016279dd6c866d2cd83ff1504775af3bb32240",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase42.mjs",
+      "category": "test",
+      "sizeBytes": 22953,
+      "sha256": "7a9c014c6bdfb95f31a64b7996abfecd36c606ccacad415d4307d6bc3465ad5f",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase43.mjs",
+      "category": "test",
+      "sizeBytes": 25374,
+      "sha256": "08e18c602af96769e0a5f9f1fed4a4cf198cd71e9fc9dde4829ed744eab9d60e",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase44.mjs",
+      "category": "test",
+      "sizeBytes": 20925,
+      "sha256": "d69cc6e64c0c878539e997d5f0386baa72a55880ee824684079ada31512f8216",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase45.mjs",
+      "category": "test",
+      "sizeBytes": 21554,
+      "sha256": "501b44a283d95ae27f93b3763ac7e49301123e4a99ebc4bd463185b173ea9dcf",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase46.mjs",
+      "category": "test",
+      "sizeBytes": 23947,
+      "sha256": "7058486026a75378729a000b78e0480924459ec3c98eaa06bbd30af1eeef0c93",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase47.mjs",
+      "category": "test",
+      "sizeBytes": 32308,
+      "sha256": "e856a60b2e2338163b8f76972c48466c1584d182bd9a4e4ccec10c7d3e2ce5d3",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase48.mjs",
+      "category": "test",
+      "sizeBytes": 29268,
+      "sha256": "7b003b30ecd6c5631205f3e5f0fe2da99ab8d63bc295f3810364a2054d0b8bae",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase49.mjs",
+      "category": "test",
+      "sizeBytes": 34863,
+      "sha256": "75558cf17e0244c2c589323a1cdadedc1a31ecfbb4350ee760d643eb524c4276",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase50.mjs",
+      "category": "test",
+      "sizeBytes": 60370,
+      "sha256": "d795e34d0775ab892d124f2c59845cf44f1579791016c5a3fb2559a9c08e6d85",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase51.mjs",
+      "category": "test",
+      "sizeBytes": 50437,
+      "sha256": "96063511a58684b8d3f0718d794b2038b86af854d500c5bbb9f341446c79c774",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase52.mjs",
+      "category": "test",
+      "sizeBytes": 51054,
+      "sha256": "b891ab0f53fafc97f82808e64ae6509f58fbe0d690dcf0fef4f94cea62b22afb",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase53.mjs",
+      "category": "test",
+      "sizeBytes": 43135,
+      "sha256": "84b6ed62bfa7cb3a6764e7118ebbf2181e55f29b054a6e558abf5bfb6f6b3b38",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase54.mjs",
+      "category": "test",
+      "sizeBytes": 39097,
+      "sha256": "8aabd665fad97d95d9784cb59675e75d1f83490f6dd959f0c1b35f33c92a5700",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase55.mjs",
+      "category": "test",
+      "sizeBytes": 27332,
+      "sha256": "7c0eeb17748f2481df907fe3ee4aa3286d4c69c5b47f09116b9e12443984dd57",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase56.mjs",
+      "category": "test",
+      "sizeBytes": 50481,
+      "sha256": "9f39f427c34b1cad48a96eb4b62c261096940e28ddfb2e3d82c9b1bb0db2a125",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase57.mjs",
+      "category": "test",
+      "sizeBytes": 21771,
+      "sha256": "41d5b53a851011cf839a21794a20e10005fe4c20cb3c45e2aae2aa68a1b4925b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase58-ui.mjs",
+      "category": "test",
+      "sizeBytes": 10317,
+      "sha256": "e1529e2d13165e8dedf1ec430623d921396d38ffd1d8f126e0dc8ab433838ac8",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase58.mjs",
+      "category": "test",
+      "sizeBytes": 14102,
+      "sha256": "a2627c1fce4ac25a885684d9f0b5dfd4d660470734a19a59936131b4c8070e6d",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase59.mjs",
+      "category": "test",
+      "sizeBytes": 16539,
+      "sha256": "43f0a022c8325deb37b472252f0c8430af0b4dfb6a13e6e470bc73a8c899646c",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase60-ui.mjs",
+      "category": "test",
+      "sizeBytes": 10400,
+      "sha256": "bcaab5fa2b86c879335c3856858fdca0c5a5fd2dbcc981d1606952cbbca2ab0b",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-phase60.mjs",
+      "category": "test",
+      "sizeBytes": 5917,
+      "sha256": "84eb6fbcd40fadc8e75fd371fae0058ce07ff7a616adde5d4ca0a6f0d4f633b6",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-premium.mjs",
+      "category": "test",
+      "sizeBytes": 14176,
+      "sha256": "17e2330dfcc03cbd233b9cf96d38d810fdde56bf3fdb247868c880af43b5e7d1",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-responsive.mjs",
+      "category": "test",
+      "sizeBytes": 25418,
+      "sha256": "d7efd104429af513eb3cad64fb4d7b455b83485a567674b5863cd6efa1f295cb",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-tools.mjs",
+      "category": "test",
+      "sizeBytes": 314235,
+      "sha256": "b3bcd10c1ed2417a50280045dac54b5c81405c69fd6a6cdd7c77671c61a2c401",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/test-wasm.mjs",
+      "category": "test",
+      "sizeBytes": 4014,
+      "sha256": "2d961728fbadea555fba9de6291a9e5bee8629c34e10cf25a252dcad6825c060",
+      "copyrightHeader": "present"
+    },
+    {
+      "path": "web/tsconfig.json",
+      "category": "config",
+      "sizeBytes": 343,
+      "sha256": "a4c9b87a9ffad720de753d8999e5fb75df184f5843c066793ae682583e50c3b0",
+      "copyrightHeader": "not-applicable"
+    }
+  ],
+  "excludedFromManifest": [
+    {
+      "path": ".env.example",
+      "reason": "environment template; excluded by policy"
+    },
+    {
+      "path": "COPYRIGHT-MANIFEST.json",
+      "reason": "the manifest itself (self-reference)"
+    },
+    {
+      "path": "tools/plugin-cli/__pycache__/test_plugin_cli.cpython-312.pyc",
+      "reason": "generated bytecode"
+    }
+  ]
+}

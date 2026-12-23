@@ -11,13 +11,14 @@ your device; scanned code is never executed and never uploaded.
 
 **Developer:** DARK IBRAHIM · Telegram: [@Hunter_1B4H14](https://t.me/Hunter_1B4H14)
 
-> **Status: local, not publicly released.** Version 2.0.0 is a local
-> version set by the developer. The Web/PWA is built and tested
-> locally (5,304 checks passing; see
-> [CHANGELOG.md](CHANGELOG.md)). The Android
-> app exists (Kotlin/Jetpack Compose, API 26+, target API 36) but the
-> current build has **not** been verified on a real device, is not
-> signed with a release keystore, and no APK is published. Licensed under the owner's
+> **Status: public source release, version 2.0.0.** The Web/PWA is
+> built and tested (5,304 checks passing; see
+> [CHANGELOG.md](CHANGELOG.md)), and GitHub Actions CI passes for the
+> Web/PWA, Rust, C++/Go native, and Android debug APK builds. The
+> Android app (Kotlin/Jetpack Compose, API 26+, target API 36) builds
+> a debug/test APK in CI, but it has **not** been verified on a real
+> device, is not signed with a release keystore, and no official
+> release APK is published yet. Licensed under the owner's
 > custom proprietary license — *SafePhone BD — Free Personal Use,
 > Source-Available Proprietary License* (`CUSTOM-PROPRIETARY`, see
 > [LICENSE](LICENSE)): source is available for inspection and free
@@ -132,9 +133,9 @@ node test-phase60.mjs      # design reconstruction + release checks
 ```
 
 The full suite list is in [docs/TESTING.md](docs/TESTING.md) and in
-`.github/workflows/web.yml` (configured, including an ARM64 job;
-CI execution requires the developer's push approval and has not run
-for the current state). C++ native tests run under ASan/UBSan;
+`.github/workflows/web.yml` (including an ARM64 job; GitHub Actions
+CI runs on push and passes for Web/PWA, Rust, native, and the Android
+debug APK build). C++ native tests run under ASan/UBSan;
 Rust/Go/Android tests need their toolchains.
 
 ## Repository layout
@@ -196,9 +197,10 @@ Own bounded parsers instead of compiler frontends; no full semantic
 proof; shipped threat-intelligence data is empty until the user
 imports a dataset; SARIF validation is structural; post-quantum
 algorithms (ML-KEM/ML-DSA/SLH-DSA) are not implemented; Android
-runtime, real-device (Redmi 14C class) testing, release signing,
-hosting and CI execution are pending developer decisions. The
-project is **not ready for public release** until those are done.
+runtime, real-device (Redmi 14C class) testing, release signing and
+hosting are pending developer decisions. The source is public and CI
+passes, but there is **no official signed APK release** until device
+testing and release signing are done.
 
 ## Copyright & license
 

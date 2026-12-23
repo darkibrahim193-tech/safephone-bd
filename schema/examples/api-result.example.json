@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "scannerId": "web-api-security",
+  "engineVersion": "1.0.0",
+  "generatedAt": "2026-12-23T03:34:47.293Z",
+  "summary": {
+    "findingCount": 5,
+    "level": "CRITICAL"
+  },
+  "details": {
+    "title": "Example API",
+    "version": "1.0",
+    "specVersion": "3.0.3",
+    "endpoints": "1",
+    "methods": "POST:1",
+    "tags": "",
+    "servers": "https://api.example.com",
+    "docCoverage": "0/1 (0%)",
+    "confirmed": "3",
+    "potential": "2"
+  },
+  "findings": [
+    {
+      "findingId": "API-001",
+      "scannerId": "web-api-security",
+      "category": "api-security",
+      "severity": "HIGH",
+      "confidence": 90,
+      "reference": {
+        "kind": "api",
+        "value": "POST /admin/reset"
+      },
+      "evidence": "POST /admin/reset: no security requirement in spec",
+      "explanation": {
+        "bn": "তথ্য বদলানো endpoint-এ spec-এ কোনো authentication নেই — যে কেউ ডাকতে পারতে পারে।",
+        "en": "A data-changing endpoint declares no authentication in the spec — anyone may be able to call it."
+      },
+      "remediation": {
+        "bn": "Endpoint-এ security scheme বাধ্যতামূলক করুন এবং server-এ যাচাই করুন।",
+        "en": "Require a security scheme on the endpoint and enforce it server-side."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "verification": "CONFIRMED",
+      "cwe": "CWE-862"
+    },
+    {
+      "findingId": "API-024",
+      "scannerId": "web-api-security",
+      "category": "api-security",
+      "severity": "CRITICAL",
+      "confidence": 90,
+      "reference": {
+        "kind": "api",
+        "value": "POST /admin/reset"
+      },
+      "evidence": "POST /admin/reset: admin path without security requirement",
+      "explanation": {
+        "bn": "Admin endpoint-এ authentication নেই — এটি সবচেয়ে বিপজ্জনক configuration ভুলগুলোর একটি।",
+        "en": "An admin endpoint has no authentication — among the most dangerous configuration mistakes."
+      },
+      "remediation": {
+        "bn": "শক্তিশালী authentication ও role যাচাই বাধ্যতামূলক করুন।",
+        "en": "Require strong authentication and role checks."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "verification": "CONFIRMED",
+      "cwe": "CWE-862"
+    },
+    {
+      "findingId": "API-005",
+      "scannerId": "web-api-security",
+      "category": "api-security",
+      "severity": "LOW",
+      "confidence": 60,
+      "reference": {
+        "kind": "api",
+        "value": "Example API"
+      },
+      "evidence": "no 429 response documented on any endpoint",
+      "explanation": {
+        "bn": "কোনো endpoint-এ rate limit (429) ঘোষণা নেই — থাকলেও spec-এ লেখা নেই, নিজে যাচাই করুন।",
+        "en": "No endpoint documents rate limiting (429) — it may exist undocumented; verify manually."
+      },
+      "remediation": {
+        "bn": "Rate limit চালু করে 429 response ও header নথিভুক্ত করুন।",
+        "en": "Enable rate limiting and document the 429 response and headers."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "verification": "POTENTIAL",
+      "cwe": "CWE-770"
+    },
+    {
+      "findingId": "API-013",
+      "scannerId": "web-api-security",
+      "category": "api-security",
+      "severity": "LOW",
+      "confidence": 80,
+      "reference": {
+        "kind": "api",
+        "value": "Example API"
+      },
+      "evidence": "no 4xx response documented",
+      "explanation": {
+        "bn": "কোনো error response নথিভুক্ত নেই — client-রা ভুল আচরণ করতে পারে, error আকার অজানা।",
+        "en": "No error responses are documented — clients cannot handle failures predictably."
+      },
+      "remediation": {
+        "bn": "400/401/403/404/429 response নথিভুক্ত করুন।",
+        "en": "Document 400/401/403/404/429 responses."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "verification": "POTENTIAL",
+      "cwe": "CWE-1059"
+    },
+    {
+      "findingId": "API-026",
+      "scannerId": "web-api-security",
+      "category": "api-security",
+      "severity": "LOW",
+      "confidence": 90,
+      "reference": {
+        "kind": "api",
+        "value": "Example API"
+      },
+      "evidence": "documentation coverage 0/1 (0%)",
+      "explanation": {
+        "bn": "অর্ধেকের বেশি endpoint-এর বিবরণ নেই — অনথিভুক্ত endpoint নিরাপত্তা পর্যালোচনা এড়িয়ে যায়।",
+        "en": "Most endpoints lack descriptions — undocumented endpoints escape security review."
+      },
+      "remediation": {
+        "bn": "প্রতিটি operation-এ summary ও auth বিবরণ লিখুন।",
+        "en": "Write a summary and auth description for every operation."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "verification": "CONFIRMED",
+      "cwe": "CWE-1059"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "registry": "safephone-hdr-rules",
+  "version": "1.0.0",
+  "description": "Canonical HDR finding-ID registry for SafePhone BD. One ID means one thing across the web tool, the Go engine, Android and docs. Web IDs HDR-001..031 were kept canonical; Go-only meanings were assigned HDR-000 and HDR-032..036 during the 2026-12-23 unification. Severity may vary by context; the code is the identity.",
+  "rules": [
+    {
+      "id": "HDR-000",
+      "code": "headers_no_weakness_found",
+      "category": "http-header",
+      "engines": [
+        "go"
+      ],
+      "description": "No weakness found in the checked security headers"
+    },
+    {
+      "id": "HDR-001",
+      "code": "hsts_missing",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "Strict-Transport-Security header absent"
+    },
+    {
+      "id": "HDR-002",
+      "code": "hsts_short",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "HSTS max-age under 180 days"
+    },
+    {
+      "id": "HDR-003",
+      "code": "csp_missing",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "Content-Security-Policy header absent"
+    },
+    {
+      "id": "HDR-004",
+      "code": "csp_unsafe_inline",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "CSP allows 'unsafe-inline'"
+    },
+    {
+      "id": "HDR-005",
+      "code": "csp_unsafe_eval",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "CSP allows 'unsafe-eval'"
+    },
+    {
+      "id": "HDR-006",
+      "code": "csp_wildcard",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "CSP uses a wildcard source"
+    },
+    {
+      "id": "HDR-007",
+      "code": "clickjacking_unprotected",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "No X-Frame-Options and no CSP frame-ancestors"
+    },
+    {
+      "id": "HDR-008",
+      "code": "xcto_missing",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "X-Content-Type-Options: nosniff absent"
+    },
+    {
+      "id": "HDR-009",
+      "code": "referrer_policy_missing",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "Referrer-Policy header absent"
+    },
+    {
+      "id": "HDR-010",
+      "code": "permissions_policy_missing",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "Permissions-Policy header absent"
+    },
+    {
+      "id": "HDR-011",
+      "code": "cookie_missing_flags",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "Cookie missing Secure/HttpOnly/SameSite flag(s), combined finding"
+    },
+    {
+      "id": "HDR-012",
+      "code": "cookie_samesite_none_no_secure",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "SameSite=None without Secure"
+    },
+    {
+      "id": "HDR-013",
+      "code": "server_disclosure",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "Server header discloses version/technology details"
+    },
+    {
+      "id": "HDR-014",
+      "code": "powered_by_disclosure",
+      "category": "http-header",
+      "engines": [
+        "web",
+        "go"
+      ],
+      "description": "X-Powered-By header discloses technology details"
+    },
+    {
+      "id": "HDR-015",
+      "code": "cors_wildcard_credentials",
+      "category": "cors",
+      "engines": [
+        "web"
+      ],
+      "description": "CORS wildcard origin combined with credentials"
+    },
+    {
+      "id": "HDR-016",
+      "code": "cors_null_origin",
+      "category": "cors",
+      "engines": [
+        "web"
+      ],
+      "description": "CORS trusts the 'null' origin"
+    },
+    {
+      "id": "HDR-017",
+      "code": "cors_missing_vary_origin",
+      "category": "cors",
+      "engines": [
+        "web"
+      ],
+      "description": "Credentialed CORS response without Vary: Origin"
+    },
+    {
+      "id": "HDR-018",
+      "code": "cors_wildcard_methods_headers_credentials",
+      "category": "cors",
+      "engines": [
+        "web"
+      ],
+      "description": "CORS method/header wildcard with credentials enabled"
+    },
+    {
+      "id": "HDR-019",
+      "code": "cookie_prefix_violation",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "__Host-/__Secure- cookie prefix requirements not met"
+    },
+    {
+      "id": "HDR-020",
+      "code": "cookie_broad_domain",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "Cookie Domain attribute overly broad"
+    },
+    {
+      "id": "HDR-021",
+      "code": "cookie_max_age_long",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "Cookie Max-Age over 400 days"
+    },
+    {
+      "id": "HDR-022",
+      "code": "cookie_partitioned_no_secure",
+      "category": "cookie",
+      "engines": [
+        "web"
+      ],
+      "description": "Partitioned cookie without Secure"
+    },
+    {
+      "id": "HDR-023",
+      "code": "csp_data_blob_script_source",
+      "category": "http-header",
+      "engines": [
+        "web"
+      ],
+      "description": "CSP allows data:/blob: as a script source"
+    },
+    {
+      "id": "HDR-024",
+      "code": "csp_http_script_source",
+      "category": "http-header",
+      "engines": [
+        "web"
+      ],
+      "description": "CSP allows http: as a script source"
+    },
+    {
+      "id": "HDR-025",
+      "code": "csp_missing_base_uri",
+      "category": "http-header",
+      "engines": [
+        "web"
+      ],
+      "description": "CSP has no base-uri directive"
+    },
+    {
+      "id": "HDR-026",
+      "code": "csp_report_only",
+      "category": "http-header",
+      "engines": [
+        "web"
+      ],
+      "description": "Only a Report-Only CSP is present"
+    },
+    {
+      "id": "HDR-027",
+      "code": "hsts_preload_requirements",
+      "category": "http-header",
+      "engines": [
+        "web"
+      ],
+      "description": "HSTS preload without includeSubDomains or one-year max-age"
+    },
+    {
+      "id": "HDR-028",
+      "code": "shared_cache_set_cookie",
+      "category": "web-config",
+      "engines": [
+        "web"
+      ],
+      "description": "Set-Cookie response allowed into shared caches"
+    },
+    {
+      "id": "HDR-029",
+      "code": "x_xss_protection_legacy",
+      "category": "web-config",
+      "engines": [
+        "web"
+      ],
+      "description": "Legacy X-XSS-Protection header enabled"
+    },
+    {
+      "id": "HDR-030",
+      "code": "coop_corp_missing",
+      "category": "web-config",
+      "engines": [
+        "web"
+      ],
+      "description": "No COOP/CORP cross-origin isolation headers"
+    },
+    {
+      "id": "HDR-031",
+      "code": "coop_unsafe_none",
+      "category": "web-config",
+      "engines": [
+        "web"
+      ],
+      "description": "Cross-Origin-Opener-Policy is unsafe-none"
+    },
+    {
+      "id": "HDR-032",
+      "code": "hsts_no_subdomains",
+      "category": "http-header",
+      "engines": [
+        "go"
+      ],
+      "description": "HSTS without includeSubDomains"
+    },
+    {
+      "id": "HDR-033",
+      "code": "xfo_allow",
+      "category": "http-header",
+      "engines": [
+        "go"
+      ],
+      "description": "X-Frame-Options allows framing (ALLOW*)"
+    },
+    {
+      "id": "HDR-034",
+      "code": "cookie_no_secure",
+      "category": "cookie",
+      "engines": [
+        "go"
+      ],
+      "description": "Cookie missing the Secure flag"
+    },
+    {
+      "id": "HDR-035",
+      "code": "cookie_no_httponly",
+      "category": "cookie",
+      "engines": [
+        "go"
+      ],
+      "description": "Cookie missing the HttpOnly flag"
+    },
+    {
+      "id": "HDR-036",
+      "code": "cookie_no_samesite",
+      "category": "cookie",
+      "engines": [
+        "go"
+      ],
+      "description": "Cookie missing the SameSite attribute"
+    }
+  ],
+  "legacyMapping": {
+    "go": {
+      "HDR-000": "HDR-000",
+      "HDR-001": "HDR-001",
+      "HDR-002": "HDR-002",
+      "HDR-003": "HDR-032",
+      "HDR-004": "HDR-003",
+      "HDR-005": "HDR-004",
+      "HDR-006": "HDR-005",
+      "HDR-007": "HDR-006",
+      "HDR-008": "HDR-007",
+      "HDR-009": "HDR-033",
+      "HDR-010": "HDR-008",
+      "HDR-011": "HDR-009",
+      "HDR-012": "HDR-010",
+      "HDR-013": "HDR-034",
+      "HDR-014": "HDR-035",
+      "HDR-015": "HDR-036",
+      "HDR-016": "HDR-013",
+      "HDR-017": "HDR-014"
+    },
+    "web": {
+      "HDR-001": "HDR-001",
+      "HDR-002": "HDR-002",
+      "HDR-003": "HDR-003",
+      "HDR-004": "HDR-004",
+      "HDR-005": "HDR-005",
+      "HDR-006": "HDR-006",
+      "HDR-007": "HDR-007",
+      "HDR-008": "HDR-008",
+      "HDR-009": "HDR-009",
+      "HDR-010": "HDR-010",
+      "HDR-011": "HDR-011",
+      "HDR-012": "HDR-012",
+      "HDR-013": "HDR-013",
+      "HDR-014": "HDR-014",
+      "HDR-015": "HDR-015",
+      "HDR-016": "HDR-016",
+      "HDR-017": "HDR-017",
+      "HDR-018": "HDR-018",
+      "HDR-019": "HDR-019",
+      "HDR-020": "HDR-020",
+      "HDR-021": "HDR-021",
+      "HDR-022": "HDR-022",
+      "HDR-023": "HDR-023",
+      "HDR-024": "HDR-024",
+      "HDR-025": "HDR-025",
+      "HDR-026": "HDR-026",
+      "HDR-027": "HDR-027",
+      "HDR-028": "HDR-028",
+      "HDR-029": "HDR-029",
+      "HDR-030": "HDR-030",
+      "HDR-031": "HDR-031"
+    }
+  }
+}

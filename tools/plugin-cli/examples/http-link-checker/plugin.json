@@ -1,0 +1,22 @@
+{
+  "id": "bd.safephone.example.http-link",
+  "name": "HTTP Link Checker (example)",
+  "description": "Example third-party plugin: flags plain http:// URLs in pasted text.",
+  "author": "DARK IBRAHIM",
+  "version": "1.0.0",
+  "category": "security-scanner",
+  "platforms": [
+    "web",
+    "pwa"
+  ],
+  "minSafePhoneVersion": "1.0.0",
+  "sdkVersion": "1.0.0",
+  "permissions": [
+    "read-input-text",
+    "report-findings",
+    "log"
+  ],
+  "entry": "plugin.js",
+  "integrity": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "license": "MIT"
+}

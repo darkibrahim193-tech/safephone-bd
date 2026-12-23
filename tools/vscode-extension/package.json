@@ -1,0 +1,54 @@
+{
+  "name": "safephone-bd",
+  "displayName": "SafePhone BD Security",
+  "description": "Local security diagnostics from SafePhone BD (developer workspace, not a complete IDE)",
+  "version": "1.0.0",
+  "publisher": "dark-ibrahim",
+  "private": true,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters"
+  ],
+  "activationEvents": [
+    "onLanguage:javascript",
+    "onLanguage:typescript",
+    "onLanguage:python",
+    "onLanguage:php"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "safephone.scanFile",
+        "title": "SafePhone BD: Scan Current File"
+      },
+      {
+        "command": "safephone.scanWorkspace",
+        "title": "SafePhone BD: Scan Workspace"
+      }
+    ],
+    "configuration": {
+      "title": "SafePhone BD",
+      "properties": {
+        "safephone.cliPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to tools/safephone-cli/safephone.mjs (empty = workspace-relative default)"
+        },
+        "safephone.failOn": {
+          "type": "string",
+          "enum": [
+            "MEDIUM",
+            "HIGH",
+            "CRITICAL"
+          ],
+          "default": "HIGH",
+          "description": "Quality gate severity"
+        }
+      }
+    }
+  },
+  "author": "DARK IBRAHIM"
+}

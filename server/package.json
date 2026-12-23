@@ -1,0 +1,17 @@
+{
+  "description": "SafePhone BD self-hosted server (Phase 36). Zero dependencies; Node.js built-ins only.",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "name": "safephone-bd-server",
+  "private": true,
+  "scripts": {
+    "start": "node bin/safephone-server.mjs serve",
+    "test": "node test-server.mjs",
+    "worker": "node bin/safephone-server.mjs worker"
+  },
+  "type": "module",
+  "version": "2.0.0",
+  "author": "DARK IBRAHIM",
+  "license": "SEE LICENSE IN LICENSE"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@safephone-bd/sdk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SafePhone BD TypeScript SDK — typed local security analysis (no network, no code execution)",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "author": "DARK IBRAHIM",
+  "license": "SEE LICENSE IN LICENSE"
+}

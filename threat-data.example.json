@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 2026122201,
+  "source": "EXAMPLE ONLY - replace with your verified source name",
+  "updatedAt": "2026-12-22",
+  "blockedDomains": ["phishing.example", "scam.example"],
+  "blockedHashes": ["e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"],
+  "allowedDomains": []
+}

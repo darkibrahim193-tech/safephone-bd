@@ -1,0 +1,22 @@
+[package]
+name = "safephone-engine"
+version = "2.0.0"
+edition = "2021"
+description = "SafePhone BD native URL/phishing analysis engine (std-only, no external crates)"
+license = "LicenseRef-Proprietary"
+authors = ["DARK IBRAHIM"]
+
+[lib]
+name = "safephone_engine"
+crate-type = ["cdylib", "rlib"]
+
+# Deliberately no [dependencies]: the engine is pure std so the build never
+# depends on crates.io availability. SHA-256 and JSON serialization are
+# implemented in-tree and covered by tests.
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "unwind"
+strip = true

@@ -1,0 +1,370 @@
+{
+  "schemaVersion": "1.0.0",
+  "scannerId": "web-risk-priority",
+  "engineVersion": "1.0.0",
+  "generatedAt": "2026-12-23T00:00:00.000Z",
+  "summary": {
+    "findingCount": 11,
+    "level": "CRITICAL"
+  },
+  "details": {
+    "formula": "severityBase(80/60/40/20/0) + confidence(0-9) + exposure(0/3/5) + recurrence(0-5)",
+    "groups": "11",
+    "duplicatesRemoved": "0",
+    "rejected": "0"
+  },
+  "findings": [
+    {
+      "findingId": "PWD-001",
+      "scannerId": "web-password",
+      "category": "password",
+      "severity": "CRITICAL",
+      "confidence": 100,
+      "reference": {
+        "kind": "password",
+        "value": "[password not stored]"
+      },
+      "evidence": "password is in the built-in very-common-password list (value not shown)",
+      "explanation": {
+        "bn": "এই password সবচেয়ে বেশি ব্যবহৃত password-এর তালিকায় আছে — আক্রমণকারীরা সবার আগে এগুলোই চেষ্টা করে।",
+        "en": "This password is on the very-common-password list — attackers try these first."
+      },
+      "remediation": {
+        "bn": "সম্পূর্ণ নতুন, লম্বা ও অনুমান-কঠিন password দিন। পুরনোটা অন্য কোথাও থাকলে সেখানেও বদলান।",
+        "en": "Choose a completely new, long, hard-to-guess password. Change it everywhere else it was used."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 94,
+        "rank": 1,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "CRITICAL severity (base 80) + confidence 100% (+9) + internet-facing/credential context (+5) = 94. Fix higher scores first.",
+          "bn": "CRITICAL মাত্রা (ভিত্তি 80) + আস্থা 100% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 94। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "PWD-004",
+      "scannerId": "web-password",
+      "category": "password",
+      "severity": "CRITICAL",
+      "confidence": 100,
+      "reference": {
+        "kind": "password",
+        "value": "[password not stored]"
+      },
+      "evidence": "length is 6 characters (below 8)",
+      "explanation": {
+        "bn": "Password খুব ছোট। ছোট password কম্পিউটার দিয়ে দ্রুত ভাঙা যায়।",
+        "en": "The password is very short. Short passwords can be cracked quickly by computer."
+      },
+      "remediation": {
+        "bn": "কমপক্ষে ১২ অক্ষর, ভালো হয় ১৬+ অক্ষরের passphrase দিন।",
+        "en": "Use at least 12 characters; a 16+ character passphrase is better."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 94,
+        "rank": 2,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "CRITICAL severity (base 80) + confidence 100% (+9) + internet-facing/credential context (+5) = 94. Fix higher scores first.",
+          "bn": "CRITICAL মাত্রা (ভিত্তি 80) + আস্থা 100% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 94। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-015",
+      "scannerId": "web-headers",
+      "category": "cors",
+      "severity": "HIGH",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Access-Control-Allow-Origin: * with Access-Control-Allow-Credentials: true",
+      "explanation": {
+        "bn": "CORS-এ wildcard origin-এর সাথে credentials চালু — ব্রাউজার এই সংমিশ্রণ প্রত্যাখ্যান করে, আর এটি বিপজ্জনক configuration-এর লক্ষণ; origin reflection যোগ হলেই credentialed data ফাঁস হবে।",
+        "en": "CORS combines a wildcard origin with credentials — browsers reject this combination, and it signals a dangerous configuration; adding origin reflection would expose credentialed data."
+      },
+      "remediation": {
+        "bn": "নির্দিষ্ট trusted origin-এর তালিকা থেকে যাচাই করে origin ফেরত দিন, সাথে Vary: Origin।",
+        "en": "Reflect only allow-listed trusted origins, with Vary: Origin."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 74,
+        "rank": 3,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "HIGH severity (base 60) + confidence 95% (+9) + internet-facing/credential context (+5) = 74. Fix higher scores first.",
+          "bn": "HIGH মাত্রা (ভিত্তি 60) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 74। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-001",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "MEDIUM",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Strict-Transport-Security: (missing)",
+      "explanation": {
+        "bn": "HSTS নেই — ব্রাউজারকে জোর করে HTTPS ব্যবহার করানো হয় না, downgrade আক্রমণের সুযোগ থাকে।",
+        "en": "No HSTS — browsers are not forced to HTTPS, leaving a downgrade opening."
+      },
+      "remediation": {
+        "bn": "Strict-Transport-Security: max-age=31536000; includeSubDomains যোগ করুন।",
+        "en": "Add Strict-Transport-Security: max-age=31536000; includeSubDomains."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 54,
+        "rank": 4,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "MEDIUM severity (base 40) + confidence 95% (+9) + internet-facing/credential context (+5) = 54. Fix higher scores first.",
+          "bn": "MEDIUM মাত্রা (ভিত্তি 40) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 54। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-003",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "MEDIUM",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Content-Security-Policy: (missing)",
+      "explanation": {
+        "bn": "CSP নেই — XSS আক্রমণের বিরুদ্ধে ব্রাউজার-স্তরের বাধা নেই।",
+        "en": "No CSP — no browser-level barrier against XSS."
+      },
+      "remediation": {
+        "bn": "default-src 'self' দিয়ে শুরু করে কঠোর CSP যোগ করুন।",
+        "en": "Add a strict CSP starting from default-src 'self'."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 54,
+        "rank": 5,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "MEDIUM severity (base 40) + confidence 95% (+9) + internet-facing/credential context (+5) = 54. Fix higher scores first.",
+          "bn": "MEDIUM মাত্রা (ভিত্তি 40) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 54। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-007",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "MEDIUM",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "X-Frame-Options / frame-ancestors: (missing)",
+      "explanation": {
+        "bn": "Clickjacking সুরক্ষা নেই — পেজটি অন্য সাইটের frame-এ বসানো যেতে পারে।",
+        "en": "No clickjacking protection — the page can be framed by other sites."
+      },
+      "remediation": {
+        "bn": "X-Frame-Options: DENY অথবা CSP frame-ancestors 'none' যোগ করুন।",
+        "en": "Add X-Frame-Options: DENY or CSP frame-ancestors 'none'."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 54,
+        "rank": 6,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "MEDIUM severity (base 40) + confidence 95% (+9) + internet-facing/credential context (+5) = 54. Fix higher scores first.",
+          "bn": "MEDIUM মাত্রা (ভিত্তি 40) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 54। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "PWD-008",
+      "scannerId": "web-password",
+      "category": "password",
+      "severity": "MEDIUM",
+      "confidence": 90,
+      "reference": {
+        "kind": "password",
+        "value": "[password not stored]"
+      },
+      "evidence": "ascending/descending sequence detected (value not shown)",
+      "explanation": {
+        "bn": "পরপর সাজানো অক্ষর/সংখ্যার ধারা আছে (যেমন abcd বা 4321 ধাঁচ)।",
+        "en": "A straight sequence of letters/digits is present (like the abcd or 4321 style)."
+      },
+      "remediation": {
+        "bn": "ধারাবাহিক অক্ষর-সংখ্যা ভেঙে এলোমেলো করুন।",
+        "en": "Break up sequences with unrelated characters."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 53,
+        "rank": 7,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "MEDIUM severity (base 40) + confidence 90% (+8) + internet-facing/credential context (+5) = 53. Fix higher scores first.",
+          "bn": "MEDIUM মাত্রা (ভিত্তি 40) + আস্থা 90% (+8) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 53। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-008",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "LOW",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "X-Content-Type-Options: nosniff: (missing)",
+      "explanation": {
+        "bn": "MIME sniffing বন্ধ করা হয়নি — ফাইলের ধরন ভুল বোঝার সুযোগ থাকে।",
+        "en": "MIME sniffing is not disabled — content types may be misinterpreted."
+      },
+      "remediation": {
+        "bn": "X-Content-Type-Options: nosniff যোগ করুন।",
+        "en": "Add X-Content-Type-Options: nosniff."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 34,
+        "rank": 8,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "LOW severity (base 20) + confidence 95% (+9) + internet-facing/credential context (+5) = 34. Fix higher scores first.",
+          "bn": "LOW মাত্রা (ভিত্তি 20) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 34। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-009",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "LOW",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Referrer-Policy: (missing)",
+      "explanation": {
+        "bn": "Referrer-Policy নেই — URL-এর তথ্য অন্য সাইটে ফাঁস হতে পারে।",
+        "en": "No Referrer-Policy — URL details may leak to other sites."
+      },
+      "remediation": {
+        "bn": "Referrer-Policy: strict-origin-when-cross-origin যোগ করুন।",
+        "en": "Add Referrer-Policy: strict-origin-when-cross-origin."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 34,
+        "rank": 9,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "LOW severity (base 20) + confidence 95% (+9) + internet-facing/credential context (+5) = 34. Fix higher scores first.",
+          "bn": "LOW মাত্রা (ভিত্তি 20) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 34। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-010",
+      "scannerId": "web-headers",
+      "category": "http-header",
+      "severity": "LOW",
+      "confidence": 95,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Permissions-Policy: (missing)",
+      "explanation": {
+        "bn": "Permissions-Policy নেই — camera/microphone/geolocation-এর মতো ক্ষমতা সীমিত করা হয়নি।",
+        "en": "No Permissions-Policy — camera/microphone/geolocation are not restricted."
+      },
+      "remediation": {
+        "bn": "Permissions-Policy: camera=(), microphone=(), geolocation=() জাতীয় নীতি যোগ করুন।",
+        "en": "Add a Permissions-Policy such as camera=(), microphone=(), geolocation=()."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 34,
+        "rank": 10,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "LOW severity (base 20) + confidence 95% (+9) + internet-facing/credential context (+5) = 34. Fix higher scores first.",
+          "bn": "LOW মাত্রা (ভিত্তি 20) + আস্থা 95% (+9) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 34। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    },
+    {
+      "findingId": "HDR-030",
+      "scannerId": "web-headers",
+      "category": "web-config",
+      "severity": "INFO",
+      "confidence": 80,
+      "reference": {
+        "kind": "header",
+        "value": "pasted-headers"
+      },
+      "evidence": "Cross-Origin-Opener-Policy / Cross-Origin-Resource-Policy: (missing)",
+      "explanation": {
+        "bn": "Cross-origin isolation header নেই — সংবেদনশীল অ্যাপে COOP/CORP বাড়তি সুরক্ষা দেয়।",
+        "en": "No cross-origin isolation headers — COOP/CORP add protection for sensitive apps."
+      },
+      "remediation": {
+        "bn": "Cross-Origin-Opener-Policy: same-origin এবং Cross-Origin-Resource-Policy: same-origin বিবেচনা করুন।",
+        "en": "Consider Cross-Origin-Opener-Policy: same-origin and Cross-Origin-Resource-Policy: same-origin."
+      },
+      "engineVersion": "1.0.0",
+      "source": "web-local",
+      "priority": {
+        "score": 12,
+        "rank": 11,
+        "effort": "quick",
+        "occurrences": 1,
+        "why": {
+          "en": "INFO severity (base 0) + confidence 80% (+7) + internet-facing/credential context (+5) = 12. Fix higher scores first.",
+          "bn": "INFO মাত্রা (ভিত্তি 0) + আস্থা 80% (+7) + ইন্টারনেট-মুখী/credential প্রসঙ্গ (+5) = 12। বেশি score আগে ঠিক করুন।"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Android cross-compile via the locally installed NDK clang drivers.
+# Paths are filled in by build-native.sh (absolute, machine-specific) into
+# .cargo/config.local.toml style env vars; see that script. This file only
+# carries the portable linker arguments.
+[target.aarch64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384", "-C", "link-arg=-Wl,-z,common-page-size=16384"]
+[target.x86_64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384", "-C", "link-arg=-Wl,-z,common-page-size=16384"]

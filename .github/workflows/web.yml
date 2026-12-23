@@ -1,0 +1,133 @@
+name: Web App / PWA
+
+on:
+  pull_request:
+    paths:
+      - "web/**"
+      - "schema/**"
+      - "analyzers/**"
+      - "tools/**"
+      - ".github/workflows/web.yml"
+  push:
+    paths:
+      - "web/**"
+      - "schema/**"
+      - "analyzers/**"
+      - "tools/**"
+      - ".github/workflows/web.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Shared schema validation
+        run: |
+          python3 schema/validate.py
+          python3 schema/test_hdr_registry.py
+      - name: Build WASM engine for web
+        working-directory: rust-engine
+        run: |
+          rustup target add wasm32-unknown-unknown
+          cargo build --release --target wasm32-unknown-unknown
+          mkdir -p ../web/public
+          cp target/wasm32-unknown-unknown/release/safephone_engine.wasm ../web/public/
+      - name: WASM module test
+        run: |
+          node web/build.mjs
+          node web/test-wasm.mjs
+      # Phase 58: CI previously ran only 4 of the suites; run the
+      # full regression set (tools/design/premium/phase40/a11y,
+      # 16 language analyzers 42-55, infra 56, universal 57,
+      # E2E 58) plus server/CLI/LSP/SDK. A failing suite fails
+      # the build; nothing is masked with continue-on-error.
+      - name: Full web regression suites
+        run: |
+          for t in test-tools test-analyzers test-design test-premium \
+              test-phase40 test-a11y-pwa test-phase42 test-phase43 \
+              test-phase44 test-phase45 test-phase46 test-phase47 \
+              test-phase48 test-phase49 test-phase50 test-phase51 \
+              test-phase52 test-phase53 test-phase54 test-phase55 \
+              test-phase56 test-phase57 test-phase58 test-phase59 test-phase60 \
+              test-developer-center test-offline test-ownership; do
+            echo "== $t"
+            node "web/$t.mjs"
+          done
+      - name: Server, CLI/LSP and SDK tests
+        run: |
+          node server/test-server.mjs
+          node tools/safephone-cli/test-cli.mjs
+          python3 -m unittest discover -s sdk/python -p "test_*.py"
+      - name: Secret scan (tracked files)
+        run: python3 tools/secret-scan.py
+      - name: Plugin CLI tests
+        run: python3 -m unittest discover -s tools/plugin-cli -p "test_*.py"
+      - name: Own SBOM (CycloneDX, own tooling)
+        run: node tools/generate-sbom.mjs safephone-bd-2.0.0.cdx.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SafePhoneBD-sbom
+          path: safephone-bd-2.0.0.cdx.json
+          if-no-files-found: error
+      - name: Web production build (zero npm dependencies)
+        working-directory: web
+        run: node build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SafePhoneBD-web-dist
+          path: web/dist
+          if-no-files-found: error
+
+  # Phase 58: ARM64 verification on GitHub's ARM runner. The web
+  # engine is plain JS/WASM; this proves the suites pass on ARM64
+  # Linux. It does NOT prove Android device behaviour.
+  web-arm64:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Build WASM engine for web
+        working-directory: rust-engine
+        run: |
+          rustup target add wasm32-unknown-unknown
+          cargo build --release --target wasm32-unknown-unknown
+          mkdir -p ../web/public
+          cp target/wasm32-unknown-unknown/release/safephone_engine.wasm ../web/public/
+      - name: Build and core suites on ARM64
+        run: |
+          node web/build.mjs
+          node web/test-tools.mjs
+          node web/test-analyzers.mjs
+          node web/test-phase57.mjs
+          node web/test-phase58.mjs
+          node web/test-phase59.mjs
+          node web/test-phase60.mjs
+          node web/test-offline.mjs
+          node server/test-server.mjs
+
+  dependency-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/dependency-review-action@v4

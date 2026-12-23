@@ -1,0 +1,40 @@
+name: C++ and Go Native Engines
+
+on:
+  push:
+    paths:
+      - "cpp-engine/**"
+      - "go-engine/**"
+      - ".github/workflows/native.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cpp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: C++ binary engine tests
+        run: |
+          cmake -S cpp-engine -B build-cpp -DCMAKE_BUILD_TYPE=Release
+          cmake --build build-cpp
+          ./build-cpp/binary_inspect_tests
+
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go-engine/go.mod
+      - name: Go network engine tests
+        working-directory: go-engine
+        run: go vet ./... && go test ./...

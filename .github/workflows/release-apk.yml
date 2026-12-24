@@ -10,9 +10,17 @@ name: Build Signed Release APK
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_release:
+        description: "Publish GitHub Release v2.0.0 with the signed APKs"
+        type: boolean
+        required: false
+        default: false
 
+# contents: write is used only by the optional publish step below to
+# create the v2.0.0 tag and Release; the build itself only reads.
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: release-apk-${{ github.ref }}
@@ -65,13 +73,85 @@ jobs:
           done
           sha256sum *.apk > SHA256SUMS.txt
           cat SHA256SUMS.txt
+      - name: Stage release assets
+        run: |
+          mkdir -p release-assets
+          cp app/build/outputs/apk/release/app-arm64-v8a-release.apk \
+            release-assets/SafePhoneBD-v2.0.0-arm64-v8a.apk
+          cp app/build/outputs/apk/release/app-universal-release.apk \
+            release-assets/SafePhoneBD-v2.0.0-universal.apk
+          cp app/build/outputs/apk/release/app-x86_64-release.apk \
+            release-assets/SafePhoneBD-v2.0.0-x86_64.apk
+          cd release-assets
+          sha256sum *.apk > SHA256SUMS.txt
+          cat SHA256SUMS.txt
       - name: Remove decoded keystore
         if: always()
         run: rm -f "$RUNNER_TEMP/safephone-release.jks"
       - uses: actions/upload-artifact@v4
         with:
           name: SafePhoneBD-release
-          path: |
-            app/build/outputs/apk/release/*.apk
-            app/build/outputs/apk/release/SHA256SUMS.txt
+          path: release-assets/*
           if-no-files-found: error
+      - name: Publish GitHub Release v2.0.0
+        if: inputs.publish_release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > release-notes.md <<'EOF'
+          # SafePhone BD v2.0.0 — by DARK IBRAHIM
+
+          Privacy-first security platform for Bangladesh: an Android app
+          plus a local-first Web App/PWA with 31 security tools and
+          analyzers for 16 languages. Bengali and English. No account,
+          no tracking: checks run on your phone, and the network is
+          used only for live checks you tap yourself.
+
+          ## Which APK should I download?
+
+          - **SafePhoneBD-v2.0.0-arm64-v8a.apk** — most modern phones
+            (recommended).
+          - **SafePhoneBD-v2.0.0-universal.apk** — works on every
+            Android phone; larger file. Choose this if unsure.
+          - **SafePhoneBD-v2.0.0-x86_64.apk** — emulators and x86_64
+            devices.
+
+          ## Verify the official APK
+
+          Every APK here is signed with DARK IBRAHIM's own release key.
+          The signing certificate SHA-256 fingerprint is:
+
+          `5E:0B:42:EE:A1:AF:A5:05:FD:1D:D0:39:08:2B:B0:E6:25:24:3E:12:98:D1:82:F2:AE:7F:E7:D8:75:60:2C:F7`
+
+          Check your download against SHA256SUMS.txt before installing.
+
+          ## License
+
+          SafePhone BD is free for personal use under the SafePhone BD
+          Free Personal Use, Source-Available Proprietary License
+          (CUSTOM-PROPRIETARY). Commercial use, redistribution and
+          derivative works need the developer's prior written
+          permission. Attribution must not be removed.
+
+          Developer: DARK IBRAHIM · Telegram: @Hunter_1B4H14
+
+          © DARK IBRAHIM — All Rights Reserved.
+
+          ## SHA-256 checksums
+
+          ```
+          EOF
+          cat release-assets/SHA256SUMS.txt >> release-notes.md
+          printf '```\n' >> release-notes.md
+          if gh release view v2.0.0 >/dev/null 2>&1; then
+            gh release upload v2.0.0 release-assets/* --clobber
+            gh release edit v2.0.0 \
+              --title "SafePhone BD v2.0.0 — by DARK IBRAHIM" \
+              --notes-file release-notes.md
+          else
+            gh release create v2.0.0 release-assets/* \
+              --title "SafePhone BD v2.0.0 — by DARK IBRAHIM" \
+              --notes-file release-notes.md \
+              --target "$GITHUB_SHA"
+          fi
+          gh release view v2.0.0 --json url --jq .url

@@ -1415,14 +1415,25 @@ private fun androidx.compose.foundation.lazy.LazyListScope.linkItems(vm: MainVie
                 GoEngine.KIND_HEADERS to R.string.network_headers,
                 GoEngine.KIND_DNS_RECORDS to R.string.network_dns
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                modes.forEach { (mode, labelRes) ->
-                    FilterChip(
-                        selected = ui.netMode == mode,
-                        onClick = { vm.setNetMode(mode) },
-                        label = { Text(stringResource(labelRes), fontSize = 12.sp) },
-                        modifier = Modifier.heightIn(min = 48.dp)
-                    )
+            // Two chips per row: four in one row squeezes the last chip
+            // ("DNS records") until its label wraps letter by letter
+            // on narrow phones.
+            modes.chunked(2).forEach { rowModes ->
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    rowModes.forEach { (mode, labelRes) ->
+                        FilterChip(
+                            selected = ui.netMode == mode,
+                            onClick = { vm.setNetMode(mode) },
+                            label = {
+                                Text(
+                                    stringResource(labelRes),
+                                    fontSize = 12.sp,
+                                    maxLines = 1
+                                )
+                            },
+                            modifier = Modifier.weight(1f).heightIn(min = 48.dp)
+                        )
+                    }
                 }
             }
             Text(

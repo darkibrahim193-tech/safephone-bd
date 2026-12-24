@@ -15,14 +15,18 @@ your device; scanned code is never executed and never uploaded.
 > built and tested (5,304 checks passing; see
 > [CHANGELOG.md](CHANGELOG.md)), and GitHub Actions CI passes for the
 > Web/PWA, Rust, C++/Go native, and Android debug APK builds. The
-> Android app (Kotlin/Jetpack Compose, API 26+, target API 36) builds
-> a debug/test APK in CI, but it has **not** been verified on a real
-> device, is not signed with a release keystore, and no official
-> release APK is published yet. Licensed under the owner's
+> Android app (Kotlin/Jetpack Compose, API 26+, target API 36) is
+> built in CI and signed with the developer's own release key. It has
+> been **installed and verified working on a real device (Redmi
+> 14C)**, and the official signed APKs are published in
+> [GitHub Releases](https://github.com/darkibrahim193-tech/safephone-bd/releases/tag/v2.0.0).
+> Signing certificate SHA-256 fingerprint:
+> `5E:0B:42:EE:A1:AF:A5:05:FD:1D:D0:39:08:2B:B0:E6:25:24:3E:12:98:D1:82:F2:AE:7F:E7:D8:75:60:2C:F7`.
+> Licensed under the owner's
 > custom proprietary license — *SafePhone BD — Free Personal Use,
 > Source-Available Proprietary License* (`CUSTOM-PROPRIETARY`, see
 > [LICENSE](LICENSE)): source is available for inspection and free
-> personal use; it is not OSI-approved Open Source.  commercial use,
+> personal use; it is not OSI-approved Open Source. Commercial use,
 > redistribution, republishing and derivative distributions require
 > prior written permission from DARK IBRAHIM. It is not an
 > open-source license.
@@ -72,8 +76,9 @@ your device; scanned code is never executed and never uploaded.
   check (C++ engine), encrypted local history/lists (Android
   Keystore AES-256-GCM), Bengali/English. Permissions:
   `QUERY_ALL_PACKAGES` (core app-audit function) and `INTERNET`
-  (only for user-tapped live DNS/TLS/HTTP checks). **Not yet
-  device-verified or release-signed** — see status above.
+  (only for user-tapped live DNS/TLS/HTTP checks).
+  **Device-verified on Redmi 14C and release-signed** — official
+  signed APKs are in GitHub Releases; see status above.
 - **No LLM/AI**: explanations are rule-based and on-device. No model,
   no API key, no analytics, no telemetry.
 
@@ -196,11 +201,10 @@ the full method and table):
 Own bounded parsers instead of compiler frontends; no full semantic
 proof; shipped threat-intelligence data is empty until the user
 imports a dataset; SARIF validation is structural; post-quantum
-algorithms (ML-KEM/ML-DSA/SLH-DSA) are not implemented; Android
-runtime, real-device (Redmi 14C class) testing, release signing and
-hosting are pending developer decisions. The source is public and CI
-passes, but there is **no official signed APK release** until device
-testing and release signing are done.
+algorithms (ML-KEM/ML-DSA/SLH-DSA) are not implemented; hosting is a
+pending developer decision. The source is public, CI passes, and
+the **official signed APK release (v2.0.0)** is verified working on
+a real Redmi 14C.
 
 ## Copyright & license
 

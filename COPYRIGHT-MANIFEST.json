@@ -84,8 +84,8 @@
     {
       "path": ".github/workflows/release-apk.yml",
       "category": "config",
-      "sizeBytes": 2865,
-      "sha256": "4f1e86f4ad9800462956e65d85b6be5d81bc9b0bc21a2cb5979859830366381e",
+      "sizeBytes": 6137,
+      "sha256": "298091e6b5db7ec2bd7bb280de2ce2004c30b4a7b5ccb8b0aca7bfc8dcd8bd34",
       "copyrightHeader": "not-applicable"
     },
     {
@@ -315,8 +315,8 @@
     {
       "path": "app/src/main/java/com/darkibrahim/safephone/MainActivity.kt",
       "category": "source",
-      "sizeBytes": 94206,
-      "sha256": "25bf3c8d3108832c0136855bd3a9467d34a8e9eaa5198acce43bedf2db979742",
+      "sizeBytes": 94717,
+      "sha256": "e883eb7edc01a0815082efbe29b5c6b516417425107bf5f88a143986b755688f",
       "copyrightHeader": "present"
     },
     {
